@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard Letrinhas Kids</title>
+<style>
+:root{--blue:#2563eb;--coral:#f97316;--ink:#0f172a;--muted:#64748b;--line:#e2e8f0;--bg:#f8fafc;--card:#fff;--green:#16a34a}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.45}
+.wrap{max-width:880px;margin:0 auto;padding:0 16px 40px}
+header{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+header .wrap{display:flex;align-items:center;justify-content:space-between;padding-top:14px;padding-bottom:14px}
+.logo{font-size:1.35rem;font-weight:900;letter-spacing:-.02em}
+.logo .a{color:var(--blue)}.logo .b{color:var(--coral)}
+.badge{font-size:.72rem;font-weight:700;background:#dcfce7;color:#166534;padding:4px 10px;border-radius:999px}
+h2{font-size:1.05rem;margin:26px 0 10px}
+.sub{color:var(--muted);font-size:.88rem;margin-top:2px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:14px}
+@media(min-width:640px){.grid{grid-template-columns:repeat(5,1fr)}}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+.stat small{display:block;color:var(--muted);font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.04em}
+.stat b{font-size:1.45rem;display:block;margin-top:2px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-top:12px}
+table{width:100%;border-collapse:collapse;font-size:.9rem}
+th{text-align:left;color:var(--muted);font-size:.72rem;text-transform:uppercase;letter-spacing:.04em;padding:8px 6px;border-bottom:1px solid var(--line)}
+td{padding:9px 6px;border-bottom:1px solid var(--line)}
+tr:last-child td{border-bottom:none}
+.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+th.num{text-align:right}
+.nome{font-weight:600;word-break:break-word}
+ul{padding-left:18px}
+li{margin:5px 0}
+footer{color:var(--muted);font-size:.85rem;text-align:center;margin-top:34px}
+.erro{background:#fef2f2;border:1px solid #fecaca;color:#991b1b;border-radius:14px;padding:16px;margin-top:16px}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="logo"><span class="a">Letrinhas</span> <span class="b">Kids</span></div>
+  <span class="badge">TESTE RODANDO</span>
+</div></header>
+
+<div class="wrap">
+  <h2>Placar de hoje <span class="sub" id="hoje-data"></span></h2>
+  <p class="sub">8 campanhas ativas a R$ 10/dia na conta MUSE PRO (T3/T4/T5 originais + 5 clones AMPLO).</p>
+  <div class="grid" id="placar"></div>
+
+  <h2>Campanhas</h2>
+  <p class="sub">Números do fechamento de 26/12/2026.</p>
+  <div class="card" style="padding:6px 10px"><table>
+    <thead><tr><th>Campanha</th><th class="num">Gasto</th><th class="num">Impr.</th><th class="num">Cliques</th><th class="num">CTR</th></tr></thead>
+    <tbody id="campanhas"></tbody>
+  </table></div>
+
+  <h2>Histórico diário</h2>
+  <div class="card" style="padding:6px 10px"><table>
+    <thead><tr><th>Dia</th><th class="num">Gasto</th><th class="num">Impr.</th><th class="num">Cliques</th><th class="num">Leads</th><th class="num">Vendas</th></tr></thead>
+    <tbody id="historico"></tbody>
+  </table></div>
+
+  <h2>Desenho novo no ar — desde 26/12 à noite</h2>
+  <div class="card"><ul>
+    <li>Página de vendas nova, com header, logo e “saiba mais” módulo a módulo.</li>
+    <li><strong>Kit Essencial</strong> de R$ 39,90 por <strong>R$ 19,90</strong>.</li>
+    <li><strong>Kit Completo</strong> de R$ 120,00 por <strong>R$ 84,50</strong> (tudo do Essencial + matemática, planner, plataforma e kit férias).</li>
+    <li>Pop-up no clique do Essencial oferecendo o Completo por <strong>R$ 59,90</strong>.</li>
+    <li>Sem isca de amostra grátis nos anúncios — a amostra é oferecida dentro da conversa.</li>
+    <li>Atendimento no WhatsApp pelo <strong>Professor Marcio</strong>.</li>
+  </ul></div>
+
+  <h2>Marco zero e metas</h2>
+  <div class="card"><ul>
+    <li>Marco zero: 26/12/2026, 01h28 — tudo zerado, saldo pré-pago de R$ 11,50.</li>
+    <li>Meta de CPA: até R$ 10–14 por venda.</li>
+    <li>Meta de ticket médio: R$ 25–30.</li>
+  </ul></div>
+
+  <div id="erro"></div>
+  <footer>Última atualização: <span id="atualizado">—</span><br>Dashboard pública de acompanhamento do teste Letrinhas Kids.</footer>
+</div>
+
+<script>
+const fmtBRL = v => "R$ " + Number(v).toLocaleString("pt-BR", {minimumFractionDigits: 2, maximumFractionDigits: 2});
+const fmtNum = v => Number(v).toLocaleString("pt-BR");
+const fmtData = iso => { const [a,m,d] = iso.split("-"); return d + "/" + m + "/" + a; };
+
+function render(d) {
+  document.getElementById("hoje-data").textContent = d.hoje.data ? "· " + fmtData(d.hoje.data) : "";
+  const stats = [
+    ["Gasto hoje", fmtBRL(d.hoje.gasto)],
+    ["Impressões", fmtNum(d.hoje.impressoes)],
+    ["Cliques", fmtNum(d.hoje.cliques)],
+    ["Leads WhatsApp", fmtNum(d.hoje.leads)],
+    ["Vendas", fmtNum(d.hoje.vendas)]
+  ];
+  document.getElementById("placar").innerHTML = stats.map(
+    ([k,v]) => `<div class="stat"><small>${k}</small><b>${v}</b></div>`).join("");
+
+  document.getElementById("campanhas").innerHTML = d.campanhas.map(c => `<tr>
+    <td class="nome">${c.nome}</td>
+    <td class="num">${fmtBRL(c.gasto)}</td>
+    <td class="num">${fmtNum(c.impressoes)}</td>
+    <td class="num">${fmtNum(c.cliquesLink)}</td>
+    <td class="num">${c.ctr == null ? "—" : c.ctr.toLocaleString("pt-BR",{minimumFractionDigits:2}) + "%"}</td>
+  </tr>`).join("");
+
+  document.getElementById("historico").innerHTML = d.historico.map(h => `<tr>
+    <td class="nome">${fmtData(h.data)} <span class="sub">${h.status || ""}</span></td>
+    <td class="num">${fmtBRL(h.gasto)}</td>
+    <td class="num">${fmtNum(h.impressoes)}</td>
+    <td class="num">${fmtNum(h.cliques)}</td>
+    <td class="num">${fmtNum(h.leads)}</td>
+    <td class="num">${fmtNum(h.vendas)}</td>
+  </tr>`).join("");
+
+  const dt = new Date(d.atualizadoEm);
+  document.getElementById("atualizado").textContent = isNaN(dt) ? d.atualizadoEm :
+    dt.toLocaleString("pt-BR", {day:"2-digit", month:"2-digit", year:"numeric", hour:"2-digit", minute:"2-digit"});
+}
+
+fetch("dados.json", {cache: "no-store"})
+  .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+  .then(render)
+  .catch(() => {
+    document.getElementById("erro").innerHTML =
+      '<div class="erro">Não consegui carregar os dados agora. Tenta atualizar a página em instantes.</div>';
+  });
+</script>
+</body>
+</html>
