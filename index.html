@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dashboard Letrinhas Kids</title>
 <style>
-:root{--bg:#EEF3F8;--card:#FFFFFF;--borda:#D8E1EC;--sub:#EAF0F7;--verde:#6FA800;--verde-esc:#4A7A00;--verde-suave:#EDF6DC;--titulo:#17263B;--corpo:#5B6B7F;--sec:#7A8A9E;--azul:#2F7FE0;--ambar-bg:#FFF3D6;--ambar-bd:#F2C14E;--ambar-tx:#8A6100;--vermelho:#D92D20}
+:root{--bg:#EEF3F8;--card:#FFFFFF;--borda:#D8E1EC;--sub:#EAF0F7;--verde:#6FA800;--verde-esc:#4A7A00;--verde-suave:#EDF6DC;--titulo:#17263B;--corpo:#5B6B7F;--sec:#7A8A9E;--azul:#2F7FE0;--ambar-bg:#FFF3D6;--ambar-bd:#F2C14E;--ambar-tx:#8A6100;--vermelho:#D92D20;--pill-bg:#E3EAF2;--linha:#E7EDF4;--erro-bg:#FDECEA;--sobre-verde:#FFFFFF;--mapa-bom:#EDF6DC;--mapa-txt:#17263B;--mapa-sec:#7A8A9E;--cinza-barra:#B9C6D6;color-scheme:light}
 *{box-sizing:border-box;margin:0;padding:0}
 body{background:var(--bg);color:var(--corpo);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:15px;line-height:1.45}
 .wrap{max-width:1000px;margin:0 auto;padding:16px 14px 48px}
@@ -14,7 +14,7 @@ body{background:var(--bg);color:var(--corpo);font-family:Inter,system-ui,-apple-
 h2{color:var(--titulo);font-size:24px;font-weight:800;margin-bottom:6px}
 h3{color:var(--titulo);font-size:18px;font-weight:700;margin-bottom:6px}
 .desc{color:var(--corpo);font-size:15px;margin-bottom:14px}
-.pill{display:inline-flex;align-items:center;gap:7px;background:#E3EAF2;color:var(--titulo);border-radius:999px;padding:5px 13px;font-size:12px;font-weight:700;letter-spacing:.04em}
+.pill{display:inline-flex;align-items:center;gap:7px;background:var(--pill-bg);color:var(--titulo);border-radius:999px;padding:5px 13px;font-size:12px;font-weight:700;letter-spacing:.04em}
 .dot{width:9px;height:9px;border-radius:50%;background:var(--verde);display:inline-block}
 .topo{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:8px}
 .pequeno{font-size:13px;color:var(--sec)}
@@ -30,17 +30,17 @@ h3{color:var(--titulo);font-size:18px;font-weight:700;margin-bottom:6px}
 .kpi{font-size:32px;font-weight:800;color:var(--titulo);font-variant-numeric:tabular-nums;line-height:1.15}
 .guias{position:sticky;top:8px;z-index:10;background:var(--card);border:1px solid var(--borda);border-radius:999px;padding:5px;display:flex;gap:5px;margin-bottom:18px;box-shadow:0 2px 10px rgba(23,38,59,.06)}
 .guia{flex:1;border:0;background:transparent;color:var(--corpo);font:inherit;font-weight:700;font-size:15px;padding:10px 6px;border-radius:999px;cursor:pointer}
-.guia.ativa{background:var(--verde);color:#fff}
+.guia.ativa{background:var(--verde);color:var(--sobre-verde)}
 .nova{background:var(--verde-suave);color:var(--verde-esc);font-size:10px;font-weight:800;border-radius:999px;padding:2px 7px;margin-left:5px;vertical-align:2px}
-.guia.ativa .nova{background:rgba(255,255,255,.3);color:#fff}
+.guia.ativa .nova{background:rgba(0,0,0,.18);color:var(--sobre-verde)}
 .selo{display:inline-block;border-radius:999px;padding:2px 10px;font-size:12px;font-weight:700;background:var(--sub);color:var(--corpo)}
 .selo.ativa{background:var(--verde-suave);color:var(--verde-esc)}
-.selo.pausada{background:#FDECEA;color:var(--vermelho)}
+.selo.pausada{background:var(--erro-bg);color:var(--vermelho)}
 .selo.ambar{background:var(--ambar-bg);color:var(--ambar-tx);border:1px solid var(--ambar-bd)}
 .ambar{background:var(--ambar-bg);border:1px solid var(--ambar-bd);color:var(--ambar-tx);border-radius:14px;padding:14px;margin-top:12px}
 table{width:100%;border-collapse:collapse;font-size:14px}
 th{text-align:left;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--sec);padding:8px 6px;border-bottom:1px solid var(--borda)}
-td{padding:9px 6px;border-bottom:1px solid #E7EDF4;color:var(--corpo);font-variant-numeric:tabular-nums}
+td{padding:9px 6px;border-bottom:1px solid var(--linha);color:var(--corpo);font-variant-numeric:tabular-nums}
 td b{color:var(--titulo)}
 .camp{border:1px solid var(--borda);border-radius:16px;padding:16px;margin-bottom:12px}
 .camp .cab{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:6px}
@@ -54,11 +54,11 @@ td b{color:var(--titulo)}
 .linha-barra{display:grid;grid-template-columns:110px 1fr 120px;gap:10px;align-items:center;margin:9px 0;font-size:13px}
 @media(max-width:560px){.linha-barra{grid-template-columns:78px 1fr 96px}}
 a{color:var(--azul);text-decoration:none;word-break:break-all}
-.btn{background:var(--verde);color:#fff;border:0;border-radius:999px;padding:9px 18px;font:inherit;font-weight:700;cursor:pointer}
+.btn{background:var(--verde);color:var(--sobre-verde);border:0;border-radius:999px;padding:9px 18px;font:inherit;font-weight:700;cursor:pointer}
 .btn.sec{background:var(--card);color:var(--corpo);border:1px solid var(--borda)}
 .seg{display:inline-flex;background:var(--sub);border-radius:999px;padding:4px;gap:4px}
 .seg button{border:0;background:transparent;font:inherit;font-weight:700;color:var(--corpo);padding:8px 16px;border-radius:999px;cursor:pointer}
-.seg button.ativo{background:var(--verde);color:#fff}
+.seg button.ativo{background:var(--verde);color:var(--sobre-verde)}
 .atalhos{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
 .cal{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
 .cal .dow{text-align:center;font-size:11px;font-weight:700;letter-spacing:.06em;color:var(--sec);padding:4px 0}
@@ -66,8 +66,8 @@ a{color:var(--azul);text-decoration:none;word-break:break-all}
 .dia small{display:block;font-size:11px;font-weight:600;color:var(--sec)}
 .dia.futuro{opacity:.45}
 .dia.hoje{border-color:var(--ambar-bd)}
-.dia.sel{background:var(--verde);color:#fff}
-.dia.sel small{color:#fff}
+.dia.sel{background:var(--verde);color:var(--sobre-verde)}
+.dia.sel small{color:var(--sobre-verde)}
 .dia.vazio{background:transparent;cursor:default}
 .tag-hoje{background:var(--ambar-bg);color:var(--ambar-tx);font-size:9px;font-weight:800;border-radius:999px;padding:1px 6px}
 .funil-etapa{margin:10px 0}
@@ -76,16 +76,20 @@ a{color:var(--azul);text-decoration:none;word-break:break-all}
 .rec{border-left:5px solid var(--verde);background:var(--sub);border-radius:12px;padding:13px 15px;margin-bottom:10px}
 .rec b{color:var(--titulo)}
 ol.passos{list-style:none;counter-reset:p}
-ol.passos li{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid #E7EDF4}
+ol.passos li{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--linha)}
 ol.passos li:last-child{border-bottom:0}
 ol.passos .n{background:var(--verde-suave);color:var(--verde-esc);font-weight:800;border-radius:50%;width:28px;height:28px;flex:0 0 28px;display:flex;align-items:center;justify-content:center}
 ol.passos b{color:var(--titulo)}
 ol.passos .data{margin-left:auto;flex:0 0 auto}
 .glosa b{color:var(--titulo)}
 .oculto{display:none}
-.erro{background:#FDECEA;border:1px solid var(--vermelho);color:var(--vermelho);border-radius:14px;padding:16px}
+.erro{background:var(--erro-bg);border:1px solid var(--vermelho);color:var(--vermelho);border-radius:14px;padding:16px}
 svg text{font-family:Inter,system-ui,sans-serif}
+@media(prefers-color-scheme:dark){:root:not([data-tema=claro]){--bg:#0B1220;--card:#111A2E;--borda:#243354;--sub:#1B2745;--verde:#8FE000;--verde-esc:#8FE000;--verde-suave:#22331A;--titulo:#FFFFFF;--corpo:#A8B6CC;--sec:#7E8FAD;--azul:#5EA8F0;--ambar-bg:#3A2E10;--ambar-bd:#F2C14E;--ambar-tx:#F5CE6B;--vermelho:#FF7A6B;--pill-bg:#1B2745;--linha:#243354;--erro-bg:#3A1A18;--sobre-verde:#000000;--mapa-bom:#22331A;--mapa-txt:#FFFFFF;--mapa-sec:#7E8FAD;--cinza-barra:#3A4A6B;color-scheme:dark}}
+:root[data-tema=escuro]{--bg:#0B1220;--card:#111A2E;--borda:#243354;--sub:#1B2745;--verde:#8FE000;--verde-esc:#8FE000;--verde-suave:#22331A;--titulo:#FFFFFF;--corpo:#A8B6CC;--sec:#7E8FAD;--azul:#5EA8F0;--ambar-bg:#3A2E10;--ambar-bd:#F2C14E;--ambar-tx:#F5CE6B;--vermelho:#FF7A6B;--pill-bg:#1B2745;--linha:#243354;--erro-bg:#3A1A18;--sobre-verde:#000000;--mapa-bom:#22331A;--mapa-txt:#FFFFFF;--mapa-sec:#7E8FAD;--cinza-barra:#3A4A6B;color-scheme:dark}
+.btn-tema{background:var(--pill-bg);color:var(--titulo);border:1px solid var(--borda);border-radius:999px;padding:6px 14px;font:inherit;font-size:13px;font-weight:700;cursor:pointer}
 </style>
+<script>try{var t=localStorage.getItem("lk-tema");if(t==="claro"||t==="escuro")document.documentElement.dataset.tema=t}catch(e){}</script>
 </head>
 <body>
 <div class="wrap" id="app"><p class="pequeno">Carregando dados…</p></div>
@@ -97,6 +101,13 @@ const num=v=>v==null?"—":Number(v).toLocaleString("pt-BR");
 const pct=v=>v==null?"—":Number(v).toFixed(2).replace(".",",")+"%";
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 let D=null,guia="placar",modo="um",sel=new Set(),mesAtual=null;
+let temaPref="auto";try{temaPref=localStorage.getItem("lk-tema")||"auto"}catch(e){}
+function aplicaTema(){if(temaPref==="auto")delete document.documentElement.dataset.tema;else document.documentElement.dataset.tema=temaPref;
+ try{localStorage.setItem("lk-tema",temaPref)}catch(e){}}
+function temaEfetivo(){return temaPref!=="auto"?temaPref:(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"escuro":"claro")}
+function rotuloTema(){return temaPref==="auto"?"🌗 Tema: automático ("+temaEfetivo()+")":temaPref==="escuro"?"🌙 Tema: escuro":"☀️ Tema: claro"}
+function alternaTema(){temaPref=temaPref==="auto"?"escuro":temaPref==="escuro"?"claro":"auto";aplicaTema();render()}
+if(window.matchMedia)matchMedia("(prefers-color-scheme: dark)").addEventListener?.("change",()=>{if(temaPref==="auto"&&D)render()});
 const hojeISO=()=>D.hoje.data;
 const histData=d=>D.historico.find(h=>h.data===d);
 function fmtData(iso){const[a,m,d]=iso.split("-");return d+"/"+m}
@@ -120,7 +131,7 @@ function cabecalho(){
  ["Cakto pronta","Completo (R$ 84,50) e Oferta Especial (R$ 59,90) ativos, com os 5 módulos de entrega anexados e publicados nos dois — inclusive o PDF da plataforma com o link real, sem placeholder."],
  ["API de Conversões resolvida","Token novo gerado (sem expirar, antigo intacto) e cadastrado nos dois produtos novos: “navegador + servidor”, Purchase só quando pago — igual aos 6 antigos. Zero pendência no funil."],
  ["Atendimento: Professor Marcio","Nome fictício no WhatsApp, sem isca de amostra. A amostra é oferecida dentro da conversa, como prova. Remarketing agendado pra 27/12 por volta das 10h pros 3 leads de 26/12."]];
- return `<div class="topo"><span class="pill"><span class="dot"></span>TESTE RODANDO</span><span class="pequeno">Última leitura · ${quando}</span></div>
+ return `<div class="topo"><span class="pill"><span class="dot"></span>TESTE RODANDO</span><span class="pequeno">Última leitura · ${quando}</span><button class="btn-tema" onclick="alternaTema()" title="Alternar tema: automático, escuro, claro">${rotuloTema()}</button></div>
  <p class="pequeno" style="margin-bottom:14px">Atualiza sozinha a cada 30 minutos. Métricas de hoje, conta ${esc(D.conta)}.</p>
  <section class="card verde"><h2>📈 Desenho novo no ar — 26/12 à noite</h2>
  <p class="desc">Tudo que mudou depois do marco zero, pra ninguém se perder: 27/12 é o primeiro dia cheio desse desenho (público amplo, página de dois planos com pop-up, sem isca de amostra).</p>
@@ -175,14 +186,16 @@ function placar(){
  ${D.proximosPassos.map((p,i)=>`<li><span class="n">${i+1}</span><span><b>${esc(p.titulo)}</b><br>${esc(p.texto)}</span><span class="selo data">${esc(p.data)}</span></li>`).join("")}</ol></section>
  <section class="card"><h2>Como ler este placar</h2><p>“—” é número que ainda não existe (sem impressão não há CTR; sem compra não há CPA), nunca zero disfarçado. Pixel conta intenção; Cakto conta dinheiro. Quando os dois discordarem, acredite na Cakto e investigue o pixel. Teste interno sempre descontado.</p></section>`}
 function fonteAnalise(){
- if(D.hoje.gasto>0)return{rotulo:"hoje, "+fmtLonga(D.hoje.data),camps:D.campanhas,tot:D.hoje};
- const f=[...D.historico].reverse().find(h=>h.gasto>0);
- return{rotulo:"fechamento de "+fmtLonga(f.data),camps:f.campanhas.map(c=>({...c,orcamento:10,objetivo:(D.campanhas.find(x=>x.codigo===c.codigo)||{}).objetivo||"",leitura:(D.campanhas.find(x=>x.codigo===c.codigo)||{}).leitura||"",status:(D.campanhas.find(x=>x.codigo===c.codigo)||{}).status||""})),tot:f}}
+ const datas=[...sel].sort(),s=somaDias(datas);
+ const camps=D.campanhas.map(meta=>{const x=s.campanhas[meta.codigo]||{gasto:0,impressoes:0,cliques:0,cliquesLink:0,conversas:0,compras:0};
+  return{...meta,...x,ctr:x.impressoes?x.cliques/x.impressoes*100:null,cpc:x.cliquesLink?x.gasto/x.cliquesLink:null,cpm:x.impressoes?x.gasto/x.impressoes*1000:null}});
+ const rotulo=datas.length===1?fmtLonga(datas[0]):datas.length+" dias somados ("+datas.map(fmtData).join(" + ")+")";
+ return{rotulo,camps,tot:s,datas}}
 function barras(camps,campo,fmt,maximo){
  const max=maximo||Math.max(0.0001,...camps.map(c=>c[campo]||0));
  return camps.map(c=>`<div class="linha-barra"><span><span class="ponto" style="background:${c.cor}"></span> ${c.codigo}</span><div class="barra"><i style="width:${(c[campo]||0)/max*100}%;background:${c.cor}"></i></div><span>${fmt(c[campo])}</span></div>`).join("")}
 function analise(){
- const{rotulo,camps,tot}=fonteAnalise();
+ const{rotulo,camps,tot,datas}=fonteAnalise();
  const wpp=camps.filter(c=>c.destino==="WhatsApp").reduce((a,c)=>a+c.gasto,0);
  const site=camps.filter(c=>c.destino==="Site").reduce((a,c)=>a+c.gasto,0);
  const totG=wpp+site||1;
@@ -192,22 +205,22 @@ function analise(){
  const pontos=camps.filter(c=>c.ctr!=null&&c.cpc!=null);
  const maxCpc=Math.max(1,...pontos.map(c=>c.cpc)),maxCtr=Math.max(2,...pontos.map(c=>c.ctr));
  const mapa=`<svg viewBox="0 0 320 220" width="100%" role="img" aria-label="Mapa CTR por CPC">
- <rect x="40" y="10" width="130" height="90" fill="#EDF6DC" rx="8"/><text x="48" y="28" font-size="11" fill="#4A7A00" font-weight="700">canto bom</text>
- <line x1="40" y1="190" x2="305" y2="190" stroke="#D8E1EC"/><line x1="40" y1="10" x2="40" y2="190" stroke="#D8E1EC"/>
- <text x="250" y="210" font-size="11" fill="#7A8A9E">CPC →</text><text x="4" y="20" font-size="11" fill="#7A8A9E">CTR ↑</text>
- ${pontos.map(c=>`<circle cx="${40+c.cpc/maxCpc*260}" cy="${190-c.ctr/maxCtr*175}" r="8" fill="${c.cor}"/><text x="${48+c.cpc/maxCpc*260}" y="${194-c.ctr/maxCtr*175}" font-size="11" font-weight="700" fill="#17263B">${c.codigo}</text>`).join("")}</svg>`;
+ <rect x="40" y="10" width="130" height="90" style="fill:var(--mapa-bom)" rx="8"/><text x="48" y="28" font-size="11" style="fill:var(--verde-esc)" font-weight="700">canto bom</text>
+ <line x1="40" y1="190" x2="305" y2="190" style="stroke:var(--borda)"/><line x1="40" y1="10" x2="40" y2="190" style="stroke:var(--borda)"/>
+ <text x="250" y="210" font-size="11" style="fill:var(--mapa-sec)">CPC →</text><text x="4" y="20" font-size="11" style="fill:var(--mapa-sec)">CTR ↑</text>
+ ${pontos.map(c=>`<circle cx="${40+c.cpc/maxCpc*260}" cy="${190-c.ctr/maxCtr*175}" r="8" fill="${c.cor}"/><text x="${48+c.cpc/maxCpc*260}" y="${194-c.ctr/maxCtr*175}" font-size="11" font-weight="700" style="fill:var(--mapa-txt)">${c.codigo}</text>`).join("")}</svg>`;
  const dias=D.historico.filter(h=>h.gasto>0||h.data===D.hoje.data);
  const maxDia=Math.max(1,...dias.map(d=>d.gasto));
  const evolucao=`<svg viewBox="0 0 320 180" width="100%" role="img" aria-label="Evolução dia a dia">
- ${dias.map((d,i)=>{const x=50+i*(240/Math.max(1,dias.length-1||1)),y=150-d.gasto/maxDia*120;return `<circle cx="${x}" cy="${y}" r="6" fill="${d.data===D.hoje.data?"#F2C14E":"#6FA800"}"/><text x="${x-16}" y="${y-12}" font-size="11" font-weight="700" fill="#17263B">${brl(d.gasto)}</text><text x="${x-16}" y="170" font-size="11" fill="#7A8A9E">${fmtData(d.data)}</text>`}).join("")}
+ ${dias.map((d,i)=>{const x=50+i*(240/Math.max(1,dias.length-1||1)),y=150-d.gasto/maxDia*120;return `<circle cx="${x}" cy="${y}" r="6" fill="${d.data===D.hoje.data?"#F2C14E":sel.has(d.data)?"#6FA800":"#B9C6D6"}"/><text x="${x-16}" y="${y-12}" font-size="11" font-weight="700" style="fill:var(--mapa-txt)">${brl(d.gasto)}</text><text x="${x-16}" y="170" font-size="11" style="fill:var(--mapa-sec)">${fmtData(d.data)}</text>`}).join("")}
  ${dias.length>1?`<polyline fill="none" stroke="#6FA800" stroke-width="2.5" points="${dias.map((d,i)=>`${50+i*(240/(dias.length-1))},${150-d.gasto/maxDia*120}`).join(" ")}"/>`:""}</svg>`;
  const recs=[["#6FA800","Se o CPA ficar entre R$ 10–14","Manter e confirmar com o segundo dia antes de escalar. Escala é com dinheiro de venda, aos poucos."],
  ["#F2C14E","Se houver clique e nenhum checkout","O problema é a página, não o anúncio. Revisar hero, planos e botão antes de mexer em campanha."],
  ["#D92D20","Se houver checkout e nenhuma venda","Preço ou confiança. Conferir checkout no celular, Pix e garantia perto do botão."],
  ["#2F7FE0","Se um ângulo não entregar ou custar caro","Pausar o perdedor e concentrar no vencedor. CTR abaixo de 1% é criativo morto; próximo criativo é vídeo do ângulo vencedor."]];
  const glosa=[["CTR","Cliques ÷ impressões. Mede se o anúncio chama atenção. Meta ≥ 1%."],["CPC","Custo por clique no link."],["CPM","Custo por mil impressões. Mede o preço do leilão."],["CPA","Custo por compra. Meta R$ 10–14; decide a escala."],["Conversa","Conversa iniciada no WhatsApp a partir do anúncio."],["Checkout real","Visualização da página de pagamento na Cakto, sem o teste interno."],["Marco zero","26/12, 01h28: números registrados pra não se perder."],["Pixel","Conta intenção. Quem conta dinheiro é a Cakto."],["API de Conversões","Envia o evento pelo servidor também, pra não perder compra."],["Público amplo","18–65+, todos os gêneros, termos de escola. O algoritmo acha o público pelo criativo."],["Pop-up de upgrade","Quem clica no Essencial recebe o Completo por R$ 59,90."],["Professor Marcio","Atendente fictício do WhatsApp; amostra oferecida na conversa, não no anúncio."]];
- return `<section class="card"><h2>📊 Análise gráfica</h2><p class="desc">Os mesmos números do Placar, desenhados — ${rotulo}. Hoje ainda sem gasto, a análise mostra o último fechamento.</p>
- <div class="grade4">${kpi("Gasto",brl(tot.gasto),"8 ativas × R$ 10/dia")}${kpi("Cliques no link",num(tot.cliquesLink),"CTR "+pct(tot.impressoes?tot.cliques/tot.impressoes*100:null)+" · CPC "+brl(tot.cliquesLink?tot.gasto/tot.cliquesLink:null))}${kpi("Conversas / leads",num(tot.leads),"custo por lead "+(tot.leads?brl(wpp/tot.leads):"—"))}${kpi("Compras (pixel)",num(tot.compras),"CPA — · meta R$ 10–14")}</div></section>
+ return seletorDias()+`<section class="card"><h2>📊 Análise gráfica</h2><p class="desc">Os mesmos números do Placar, desenhados — período selecionado: ${rotulo}. Troca os dias no calendário acima que todos os gráficos recalculam.</p>${tot.comDados===0?'<div class="ambar">Nenhum dia com dados na seleção — gráficos zerados, sem dado inventado.</div>':""}${tot.semDados.length?'<div class="ambar">Aviso: '+tot.semDados.map(fmtLonga).join(", ")+' sem dados ainda, fora da soma.</div>':""}
+ <div class="grade4">${kpi("Gasto",brl(tot.gasto),tot.comDados+" dia(s) com dados na seleção")}${kpi("Cliques no link",num(tot.cliquesLink),"CTR "+pct(tot.impressoes?tot.cliques/tot.impressoes*100:null)+" · CPC "+brl(tot.cliquesLink?tot.gasto/tot.cliquesLink:null))}${kpi("Conversas / leads",num(tot.leads),"custo por lead "+(tot.leads?brl(wpp/tot.leads):"—"))}${kpi("Compras (pixel)",num(tot.compras),"CPA — · meta R$ 10–14")}</div></section>
  <section class="card"><h3>Gasto por campanha</h3><p class="desc">Onde o orçamento foi. Barra cheia = maior gasto do período.</p>${barras(camps,"gasto",brl)}
  <p class="pequeno">Total do período: ${brl(camps.reduce((a,c)=>a+c.gasto,0))} (soma das campanhas; o fechamento do dia pode diferir por consolidação da Meta).</p></section>
  <div class="grade2"><section class="card"><h3>CTR por campanha</h3><p class="desc">Quem chama atenção. Meta ≥ 1%.</p>${barras(camps,"ctr",pct)}</section>
@@ -219,7 +232,7 @@ function analise(){
  <div class="barra" style="height:22px;display:flex"><i style="width:${wpp/totG*100}%;background:#6FA800"></i><i style="width:${site/totG*100}%;background:#2F7FE0"></i></div>
  <p style="margin-top:10px"><span class="ponto" style="background:#6FA800"></span> WhatsApp ${brl(wpp)} · ${pct(wpp/totG*100)}<br><span class="ponto" style="background:#2F7FE0"></span> Site ${brl(site)} · ${pct(site/totG*100)}</p></section>
  <section class="card"><h3>Mapa CTR × CPC</h3><p class="desc">Cada ponto é uma campanha. Canto bom: CTR alto e CPC baixo.</p>${mapa}</section></div>
- <section class="card"><h3>Evolução dia a dia</h3><p class="desc">Gasto por dia. Âmbar = hoje, ainda parcial.</p>${evolucao}</section>
+ <section class="card"><h3>Evolução dia a dia</h3><p class="desc">Gasto por dia. Verde = selecionado no calendário. Âmbar = hoje, ainda parcial. Cinza = fora da seleção.</p>${evolucao}</section>
  <section class="card"><h3>Ranking das campanhas</h3><p class="desc">Ordenado por CTR.</p>
  <table><tr><th>#</th><th>Campanha</th><th>CTR</th><th>CPC</th><th>Gasto</th><th>Cliques link</th></tr>
  ${ranking.map((c,i)=>`<tr><td>${i+1}</td><td><span class="ponto" style="background:${c.cor}"></span> <b>${c.codigo}</b> · ${esc(c.nome)}</td><td>${pct(c.ctr)}</td><td>${brl(c.cpc)}</td><td>${brl(c.gasto)}</td><td>${num(c.cliquesLink)}</td></tr>`).join("")}</table></section>
@@ -227,13 +240,13 @@ function analise(){
  ${camps.map(c=>`<div class="camp" style="border-left:5px solid ${c.cor}"><div class="cab"><span class="nome">${c.codigo} · ${esc(c.nome)}</span><span class="selo ${c.status==="Ativa"?"ativa":"pausada"}">${c.status}</span><span class="selo">${brl(c.orcamento)}/dia</span></div>
  <p class="pequeno">Objetivo: ${esc(c.objetivo)}</p>
  <div class="grade4" style="margin:10px 0">${kpi("Gasto",brl(c.gasto),"")}${kpi("Impressões",num(c.impressoes),"")}${kpi("Cliques link",num(c.cliquesLink),"")}${kpi("CTR",pct(c.ctr),"")}${kpi("CPC",brl(c.cpc),"")}${kpi("CPM",brl(c.impressoes?c.gasto/c.impressoes*1000:null),"")}${c.destino==="WhatsApp"?kpi("Conversas",num(c.conversas),"")+kpi("Custo/conversa",c.conversas?brl(c.gasto/c.conversas):"—",""):kpi("Compras (pixel)",num(c.compras),"")+kpi("CPA",c.compras?brl(c.gasto/c.compras):"—","meta R$ 10–14")}</div>
- <div class="barra"><i style="width:${Math.min(100,c.gasto/c.orcamento*100)}%;background:${c.cor}"></i></div>
- <p class="pequeno">${brl(c.gasto)} de ${brl(c.orcamento)} do orçamento do dia</p>
+ <div class="barra"><i style="width:${Math.min(100,c.gasto/(c.orcamento*Math.max(1,tot.comDados))*100)}%;background:${c.cor}"></i></div>
+ <p class="pequeno">${brl(c.gasto)} de ${brl(c.orcamento*Math.max(1,tot.comDados))} do orçamento do período (${brl(c.orcamento)}/dia × ${Math.max(1,tot.comDados)} dia(s))</p>
  <p class="leitura"><b>Leitura:</b> ${esc(c.leitura)}</p></div>`).join("")}</section>
  <section class="card"><h3>💡 Recomendações</h3><p class="desc">Decidido antes do dado chegar, pra não decidir no impulso.</p>
  ${recs.map(r=>`<div class="rec" style="border-left-color:${r[0]}"><b>${r[1]}</b><br>${r[2]}</div>`).join("")}</section>
  <section class="card"><h3>Glossário rápido</h3><div class="grade2">${glosa.map(g=>`<div class="glosa"><b>${g[0]}</b> — ${g[1]}</div>`).join("")}</div></section>`}
-function diario(){
+function seletorDias(){
  if(!mesAtual)mesAtual=D.hoje.data.slice(0,7);
  if(!sel.size)sel=new Set(["2026-12-26"]);
  const[ano,mes]=mesAtual.split("-").map(Number);
@@ -245,19 +258,20 @@ function diario(){
  for(let d=1;d<=diasMes;d++){const iso=`${ano}-${String(mes).padStart(2,"0")}-${String(d).padStart(2,"0")}`;
   const h=histData(iso),futuro=iso>D.hoje.data;
   cal+=`<div class="dia ${futuro?"futuro":""} ${iso===D.hoje.data?"hoje":""} ${sel.has(iso)?"sel":""}" onclick="clicaDia('${iso}')">${d}<small>${h?brl(h.gasto):futuro?"·":"—"}</small>${iso===D.hoje.data?'<span class="tag-hoje">HOJE</span>':""}</div>`}
+ return `<section class="card"><h2>🗓 Escolhe os dias</h2><p class="desc">Toca num dia pra ver só ele, ou usa “Somar dias” pra marcar vários e somar. Dia que ainda não chegou já tá no calendário — clicando nele, não aparece dado inventado. A seleção vale pras abas Análise e Diário.</p>
+ <div class="seg"><button class="${modo==="um"?"ativo":""}" onclick="modo='um';render()">Um dia</button><button class="${modo==="somar"?"ativo":""}" onclick="modo='somar';render()">Somar dias</button></div>
+ <div class="atalhos"><button class="btn sec" onclick="atalho('hoje')">Hoje</button><button class="btn sec" onclick="atalho('ontem')">Ontem</button><button class="btn sec" onclick="atalho('7')">Últimos 7 dias</button><button class="btn sec" onclick="atalho('todos')">Todos com dados</button><button class="btn sec" style="color:var(--vermelho)" onclick="sel=new Set();render()">Limpar</button></div>
+ <div class="topo"><button class="btn sec" onclick="mudaMes(-1)">‹</button><b style="color:var(--titulo);text-transform:capitalize">${nomeMes}</b><button class="btn sec" onclick="mudaMes(1)">›</button></div>
+ <div class="cal">${cal}</div>
+ <p class="pequeno" style="margin-top:10px">Valor embaixo do dia = gasto daquele dia. Contorno âmbar = hoje (parcial, fecha à meia-noite). Mostrando: ${[...sel].sort().map(fmtLonga).join(", ")||"nada"}.</p></section>`}
+function diario(){
  const datas=[...sel].sort(),s=somaDias(datas);
  const titulo=modo==="um"?(datas[0]?"Dia "+fmtLonga(datas[0]):"Nenhum dia"):"Análise somada — "+datas.length+" dia(s)";
  const camps=Object.values(s.campanhas).sort((a,b)=>b.gasto-a.gasto);
  const hist=D.historico,maxDia=Math.max(1,...hist.map(h=>h.gasto));
  const comCtr=hist.filter(h=>h.impressoes>0);
  const comparador=hist.filter(h=>h.status==="fechado").length>=2?comparar():`<p>Com o segundo fechamento, o comparador abre aqui: gasto, CTR, CPC, conversas e compras lado a lado. Pra somar vários dias de uma vez, usa o “Somar dias” no calendário.</p>`;
- return `<section class="card"><h2>🗓 Escolhe os dias</h2><p class="desc">Toca num dia pra ver só ele. Dia que ainda não chegou já tá no calendário — clicando nele, não aparece dado inventado.</p>
- <div class="seg"><button class="${modo==="um"?"ativo":""}" onclick="modo='um';render()">Um dia</button><button class="${modo==="somar"?"ativo":""}" onclick="modo='somar';render()">Somar dias</button></div>
- <div class="atalhos"><button class="btn sec" onclick="atalho('hoje')">Hoje</button><button class="btn sec" onclick="atalho('ontem')">Ontem</button><button class="btn sec" onclick="atalho('7')">Últimos 7 dias</button><button class="btn sec" onclick="atalho('todos')">Todos com dados</button><button class="btn sec" style="color:var(--vermelho)" onclick="sel=new Set();render()">Limpar</button></div>
- <div class="topo"><button class="btn sec" onclick="mudaMes(-1)">‹</button><b style="color:var(--titulo);text-transform:capitalize">${nomeMes}</b><button class="btn sec" onclick="mudaMes(1)">›</button></div>
- <div class="cal">${cal}</div>
- <p class="pequeno" style="margin-top:10px">Valor embaixo do dia = gasto daquele dia. Contorno âmbar = hoje (parcial, fecha à meia-noite). Mostrando: ${datas.map(fmtLonga).join(", ")||"nada"}.</p></section>
- <section class="card"><h2>${titulo}</h2>
+ return seletorDias()+` class="card"><h2>${titulo}</h2>
  ${s.comDados===0?`<div class="ambar">Esse dia ainda não chegou ou não tem dado registrado — nada inventado aqui.</div>`:""}
  ${s.semDados.length?`<div class="ambar">Aviso: ${s.semDados.map(fmtLonga).join(", ")} sem dados ainda, fora da soma.</div>`:""}
  <div class="grade4">${kpi("Gasto",brl(s.gasto),"no período selecionado")}${kpi("Impressões",num(s.impressoes),num(s.cliques)+" cliques · "+num(s.cliquesLink)+" no link")}${kpi("CTR / CPC",pct(s.ctr),"CPC "+brl(s.cpc)+" · CPM "+brl(s.cpm))}${kpi("Compras (pixel)",num(s.compras),"meta CPA R$ 10–14")}${kpi("Leads WhatsApp",num(s.leads),"anotado no fechamento")}${kpi("Checkout real Cakto",num(s.checkoutReal),"teste interno já descontado")}${kpi("Vendas Cakto",num(s.vendas),"faturamento "+brl(s.faturamento))}${kpi("Campanhas",num(camps.length),"no período selecionado")}</div>
@@ -271,7 +285,7 @@ function diario(){
  <section class="card"><h2>Histórico todo</h2><p class="desc">Um fechamento por dia, gravado a cada leitura da Meta (fuso de São Paulo).</p>
  <div class="grade4">${kpi("Dias registrados",num(hist.length),"desde "+fmtLonga(hist[0].data))}${kpi("Gasto somado",brl(hist.reduce((a,h)=>a+h.gasto,0)),"todos os dias da guia")}${kpi("Compras (pixel)",num(hist.reduce((a,h)=>a+h.compras,0)),"meta CPA R$ 10–14")}${kpi("Leads WhatsApp",num(hist.reduce((a,h)=>a+h.leads,0)),"anotados no fechamento")}</div>
  <h3 style="margin-top:16px">Gasto por dia</h3><p class="pequeno">Verde = selecionado. Âmbar = hoje, ainda parcial.</p>
- ${hist.map(h=>`<div class="linha-barra"><span>${fmtLonga(h.data)}</span><div class="barra"><i style="width:${h.gasto/maxDia*100}%;background:${h.data===D.hoje.data?"#F2C14E":sel.has(h.data)?"#6FA800":"#B9C6D6"}"></i></div><span>${brl(h.gasto)}</span></div>`).join("")}
+ ${hist.map(h=>`<div class="linha-barra"><span>${fmtLonga(h.data)}</span><div class="barra"><i style="width:${h.gasto/maxDia*100}%;background:${h.data===D.hoje.data?"#F2C14E":sel.has(h.data)?"#6FA800":"var(--cinza-barra)"}"></i></div><span>${brl(h.gasto)}</span></div>`).join("")}
  <h3 style="margin-top:16px">CTR por dia</h3>
  ${comCtr.length>=2?comCtr.map(h=>`<div class="linha-barra"><span>${fmtLonga(h.data)}</span><div class="barra"><i style="width:${Math.min(100,h.cliques/h.impressoes*1000)}%;background:#2F7FE0"></i></div><span>${pct(h.cliques/h.impressoes*100)}</span></div>`).join(""):`<p class="pequeno">A curva aparece com pelo menos 2 dias com entrega. Dia sem impressão fica com buraco, não com zero. ${comCtr.length?fmtLonga(comCtr[0].data)+": CTR "+pct(comCtr[0].cliques/comCtr[0].impressoes*100)+".":""}</p>`}
  </section>
@@ -294,7 +308,7 @@ function atalho(t){const hoje=D.hoje.data;
 function render(){$("#app").innerHTML=cabecalho()+(guia==="placar"?placar():guia==="analise"?analise():diario())+
  `<p class="pequeno" style="text-align:center">Dashboard pública Letrinhas Kids · atualiza a cada 30 minutos · última leitura ${new Date(D.atualizadoEm).toLocaleString("pt-BR")}</p>`}
 fetch("dados.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
- .then(d=>{D=d;render()})
+ .then(d=>{D=d;if(!sel.size){const f=[...D.historico].reverse().find(h=>h.gasto>0);sel=new Set([f?f.data:D.hoje.data])}render()})
  .catch(e=>{$("#app").innerHTML=`<div class="erro"><b>Não consegui carregar os dados.</b><br>Tenta de novo em instantes. (${esc(e.message)})</div>`});
 </script>
 </body>
