@@ -1,1 +1,529 @@
-{"atualizadoEm":"2026-12-27T01:03:00-03:00","campanhas":[{"cliquesLink":38,"cpc":0.18,"criativo":"Imprimindo em casa","ctr":9.51,"destino":"Site","gasto":6.97,"impressoes":347,"nome":"LK-T5-SITE-IMPRIMIR"},{"cliquesLink":9,"cpc":0.82,"criativo":"Capa do kit","ctr":5.14,"destino":"WhatsApp","gasto":7.34,"impressoes":253,"nome":"LK-T3-WPP-CAPA"},{"cliquesLink":21,"cpc":0.07,"criativo":"Plataforma no celular","ctr":6.77,"destino":"Site","gasto":1.38,"impressoes":266,"nome":"LK-T4-SITE-PLATAFORMA"},{"cliquesLink":0,"cpc":null,"criativo":"Imprimindo em casa","ctr":null,"destino":"WhatsApp","gasto":0.04,"impressoes":21,"nome":"LK-T2-WPP-IMPRIMIR"},{"cliquesLink":0,"cpc":null,"criativo":"Plataforma no celular","ctr":null,"destino":"WhatsApp","gasto":0,"impressoes":0,"nome":"LK-T1-WPP-PLATAFORMA"},{"cliquesLink":0,"cpc":null,"criativo":"Plataforma no celular","ctr":null,"destino":"WhatsApp","gasto":0,"impressoes":0,"nome":"LK-T1-WPP-PLATAFORMA-AMPLO"},{"cliquesLink":0,"cpc":null,"criativo":"Imprimindo em casa","ctr":null,"destino":"WhatsApp","gasto":0,"impressoes":0,"nome":"LK-T2-WPP-IMPRIMIR-AMPLO"},{"cliquesLink":0,"cpc":null,"criativo":"Capa do kit","ctr":null,"destino":"WhatsApp","gasto":0,"impressoes":0,"nome":"LK-T3-WPP-CAPA-AMPLO"},{"cliquesLink":0,"cpc":null,"criativo":"Plataforma no celular","ctr":null,"destino":"Site","gasto":0,"impressoes":0,"nome":"LK-T4-SITE-PLATAFORMA-AMPLO"},{"cliquesLink":0,"cpc":null,"criativo":"Imprimindo em casa","ctr":null,"destino":"Site","gasto":0,"impressoes":0,"nome":"LK-T5-SITE-IMPRIMIR-AMPLO"}],"historico":[{"campanhas":[{"cliquesLink":38,"ctr":9.51,"gasto":6.97,"impressoes":347,"nome":"LK-T5-SITE-IMPRIMIR"},{"cliquesLink":9,"ctr":5.14,"gasto":7.34,"impressoes":253,"nome":"LK-T3-WPP-CAPA"},{"cliquesLink":21,"ctr":6.77,"gasto":1.38,"impressoes":266,"nome":"LK-T4-SITE-PLATAFORMA"},{"cliquesLink":0,"ctr":null,"gasto":0.04,"impressoes":21,"nome":"LK-T2-WPP-IMPRIMIR"},{"cliquesLink":0,"ctr":null,"gasto":0,"impressoes":0,"nome":"LK-T1-WPP-PLATAFORMA"},{"cliquesLink":0,"ctr":null,"gasto":0,"impressoes":0,"nome":"LK-T1-WPP-PLATAFORMA-AMPLO"},{"cliquesLink":0,"ctr":null,"gasto":0,"impressoes":0,"nome":"LK-T2-WPP-IMPRIMIR-AMPLO"},{"cliquesLink":0,"ctr":null,"gasto":0,"impressoes":0,"nome":"LK-T3-WPP-CAPA-AMPLO"},{"cliquesLink":0,"ctr":null,"gasto":0,"impressoes":0,"nome":"LK-T4-SITE-PLATAFORMA-AMPLO"},{"cliquesLink":0,"ctr":null,"gasto":0,"impressoes":0,"nome":"LK-T5-SITE-IMPRIMIR-AMPLO"}],"checkoutReal":1,"cliques":64,"data":"2026-12-26","gasto":15.69,"impressoes":866,"leads":3,"status":"fechado","vendas":0},{"campanhas":[],"checkoutReal":0,"cliques":0,"data":"2026-12-27","gasto":0,"impressoes":0,"leads":0,"status":"em andamento","vendas":0}],"hoje":{"cliques":0,"data":"2026-12-27","gasto":0,"impressoes":0,"leads":0,"vendas":0}}
+{
+ "atualizadoEm": "2026-12-27T01:14:00-03:00",
+ "conta": "MUSE PRO",
+ "hoje": {
+  "data": "2026-12-27",
+  "gasto": 0,
+  "impressoes": 0,
+  "cliques": 0,
+  "cliquesLink": 0,
+  "ctr": null,
+  "cpc": null,
+  "conversas": 0,
+  "compras": 0,
+  "leads": 0,
+  "checkoutReal": 0,
+  "vendas": 0,
+  "faturamento": 0
+ },
+ "campanhas": [
+  {
+   "codigo": "T1",
+   "nome": "LK-T1-WPP-PLATAFORMA",
+   "destino": "WhatsApp",
+   "criativo": "plataforma",
+   "status": "Pausada",
+   "orcamento": 10,
+   "cor": "#E67E22",
+   "gasto": 0,
+   "impressoes": 0,
+   "cliques": 0,
+   "cliquesLink": 0,
+   "ctr": null,
+   "cpc": null,
+   "cpm": null,
+   "conversas": 0,
+   "compras": 0,
+   "objetivo": "Conversa no WhatsApp — criativo da plataforma.",
+   "leitura": "Pausada em 26/12 por não entregar. A versão AMPLO dela segue ativa."
+  },
+  {
+   "codigo": "T2",
+   "nome": "LK-T2-WPP-IMPRIMIR",
+   "destino": "WhatsApp",
+   "criativo": "imprimir",
+   "status": "Pausada",
+   "orcamento": 10,
+   "cor": "#8B5CF6",
+   "gasto": 0,
+   "impressoes": 0,
+   "cliques": 0,
+   "cliquesLink": 0,
+   "ctr": null,
+   "cpc": null,
+   "cpm": null,
+   "conversas": 0,
+   "compras": 0,
+   "objetivo": "Conversa no WhatsApp — ângulo imprimir em casa.",
+   "leitura": "Pausada em 26/12 por não entregar (gastou R$ 0,04). A versão AMPLO dela segue ativa."
+  },
+  {
+   "codigo": "T3",
+   "nome": "LK-T3-WPP-CAPA",
+   "destino": "WhatsApp",
+   "criativo": "capa",
+   "status": "Ativa",
+   "orcamento": 10,
+   "cor": "#6FA800",
+   "gasto": 0,
+   "impressoes": 0,
+   "cliques": 0,
+   "cliquesLink": 0,
+   "ctr": null,
+   "cpc": null,
+   "cpm": null,
+   "conversas": 0,
+   "compras": 0,
+   "objetivo": "Conversa no WhatsApp — criativo da capa, atendimento Professor Marcio.",
+   "leitura": "Em 26/12 trouxe as conversas, mas clique caro. Sem isca de amostra, a conversa tende a vir mais qualificada."
+  },
+  {
+   "codigo": "T4",
+   "nome": "LK-T4-SITE-PLATAFORMA",
+   "destino": "Site",
+   "criativo": "plataforma",
+   "status": "Ativa",
+   "orcamento": 10,
+   "cor": "#2F7FE0",
+   "gasto": 0,
+   "impressoes": 0,
+   "cliques": 0,
+   "cliquesLink": 0,
+   "ctr": null,
+   "cpc": null,
+   "cpm": null,
+   "conversas": 0,
+   "compras": 0,
+   "objetivo": "Venda no site — página de dois planos com pop-up de upgrade.",
+   "leitura": "Clique barato em 26/12, pouca visita à página: curiosidade. Diferencial do funil, não ângulo principal."
+  },
+  {
+   "codigo": "T5",
+   "nome": "LK-T5-SITE-IMPRIMIR",
+   "destino": "Site",
+   "criativo": "imprimir",
+   "status": "Ativa",
+   "orcamento": 10,
+   "cor": "#D6336C",
+   "gasto": 0,
+   "impressoes": 0,
+   "cliques": 0,
+   "cliquesLink": 0,
+   "ctr": null,
+   "cpc": null,
+   "cpm": null,
+   "conversas": 0,
+   "compras": 0,
+   "objetivo": "Venda no site — ângulo imprimir, página de dois planos.",
+   "leitura": "Ângulo vencedor de 26/12: maior CTR e mais cliques no link. Mãe entende na hora."
+  },
+  {
+   "codigo": "T1-AMPLO",
+   "nome": "LK-T1-WPP-PLATAFORMA-AMPLO",
+   "destino": "WhatsApp",
+   "criativo": "plataforma",
+   "status": "Ativa",
+   "orcamento": 10,
+   "cor": "#E67E22",
+   "gasto": 0,
+   "impressoes": 0,
+   "cliques": 0,
+   "cliquesLink": 0,
+   "ctr": null,
+   "cpc": null,
+   "cpm": null,
+   "conversas": 0,
+   "compras": 0,
+   "objetivo": "Conversa no WhatsApp — público amplo 18–65+, termos de escola.",
+   "leitura": "Clone amplo da noite de 26/12. Primeiro dia cheio: 27/12."
+  },
+  {
+   "codigo": "T2-AMPLO",
+   "nome": "LK-T2-WPP-IMPRIMIR-AMPLO",
+   "destino": "WhatsApp",
+   "criativo": "imprimir",
+   "status": "Ativa",
+   "orcamento": 10,
+   "cor": "#8B5CF6",
+   "gasto": 0,
+   "impressoes": 0,
+   "cliques": 0,
+   "cliquesLink": 0,
+   "ctr": null,
+   "cpc": null,
+   "cpm": null,
+   "conversas": 0,
+   "compras": 0,
+   "objetivo": "Conversa no WhatsApp — público amplo, ângulo imprimir.",
+   "leitura": "Clone amplo da noite de 26/12. Primeiro dia cheio: 27/12."
+  },
+  {
+   "codigo": "T3-AMPLO",
+   "nome": "LK-T3-WPP-CAPA-AMPLO",
+   "destino": "WhatsApp",
+   "criativo": "capa",
+   "status": "Ativa",
+   "orcamento": 10,
+   "cor": "#6FA800",
+   "gasto": 0,
+   "impressoes": 0,
+   "cliques": 0,
+   "cliquesLink": 0,
+   "ctr": null,
+   "cpc": null,
+   "cpm": null,
+   "conversas": 0,
+   "compras": 0,
+   "objetivo": "Conversa no WhatsApp — público amplo, criativo da capa.",
+   "leitura": "Clone amplo da noite de 26/12. Primeiro dia cheio: 27/12."
+  },
+  {
+   "codigo": "T4-AMPLO",
+   "nome": "LK-T4-SITE-PLATAFORMA-AMPLO",
+   "destino": "Site",
+   "criativo": "plataforma",
+   "status": "Ativa",
+   "orcamento": 10,
+   "cor": "#2F7FE0",
+   "gasto": 0,
+   "impressoes": 0,
+   "cliques": 0,
+   "cliquesLink": 0,
+   "ctr": null,
+   "cpc": null,
+   "cpm": null,
+   "conversas": 0,
+   "compras": 0,
+   "objetivo": "Venda no site — público amplo, plataforma.",
+   "leitura": "Clone amplo da noite de 26/12. Primeiro dia cheio: 27/12."
+  },
+  {
+   "codigo": "T5-AMPLO",
+   "nome": "LK-T5-SITE-IMPRIMIR-AMPLO",
+   "destino": "Site",
+   "criativo": "imprimir",
+   "status": "Ativa",
+   "orcamento": 10,
+   "cor": "#D6336C",
+   "gasto": 0,
+   "impressoes": 0,
+   "cliques": 0,
+   "cliquesLink": 0,
+   "ctr": null,
+   "cpc": null,
+   "cpm": null,
+   "conversas": 0,
+   "compras": 0,
+   "objetivo": "Venda no site — público amplo, ângulo imprimir.",
+   "leitura": "Clone amplo do ângulo vencedor. Primeiro dia cheio: 27/12."
+  }
+ ],
+ "historico": [
+  {
+   "data": "2026-12-26",
+   "status": "fechado",
+   "gasto": 15.69,
+   "impressoes": 866,
+   "cliques": 64,
+   "cliquesLink": 68,
+   "conversas": 3,
+   "compras": 0,
+   "leads": 3,
+   "checkoutReal": 1,
+   "vendas": 0,
+   "faturamento": 0,
+   "nota": "Conferência manual da noite de 26/12: 3 leads no WhatsApp, 1 checkout real visto na Cakto (teste descontado), nenhuma venda. Desenho novo entrou no ar à noite — 27/12 é o primeiro dia cheio.",
+   "campanhas": [
+    {
+     "codigo": "T1",
+     "nome": "LK-T1-WPP-PLATAFORMA",
+     "destino": "WhatsApp",
+     "cor": "#E67E22",
+     "gasto": 0,
+     "impressoes": 0,
+     "cliques": 0,
+     "cliquesLink": 0,
+     "ctr": null,
+     "cpc": null,
+     "conversas": 0,
+     "compras": 0
+    },
+    {
+     "codigo": "T2",
+     "nome": "LK-T2-WPP-IMPRIMIR",
+     "destino": "WhatsApp",
+     "cor": "#8B5CF6",
+     "gasto": 0.04,
+     "impressoes": 21,
+     "cliques": 0,
+     "cliquesLink": 0,
+     "ctr": 0,
+     "cpc": null,
+     "conversas": 0,
+     "compras": 0
+    },
+    {
+     "codigo": "T3",
+     "nome": "LK-T3-WPP-CAPA",
+     "destino": "WhatsApp",
+     "cor": "#6FA800",
+     "gasto": 7.34,
+     "impressoes": 253,
+     "cliques": 13,
+     "cliquesLink": 9,
+     "ctr": 5.14,
+     "cpc": 0.82,
+     "conversas": 3,
+     "compras": 0
+    },
+    {
+     "codigo": "T4",
+     "nome": "LK-T4-SITE-PLATAFORMA",
+     "destino": "Site",
+     "cor": "#2F7FE0",
+     "gasto": 1.38,
+     "impressoes": 266,
+     "cliques": 18,
+     "cliquesLink": 21,
+     "ctr": 6.77,
+     "cpc": 0.07,
+     "conversas": 0,
+     "compras": 0
+    },
+    {
+     "codigo": "T5",
+     "nome": "LK-T5-SITE-IMPRIMIR",
+     "destino": "Site",
+     "cor": "#D6336C",
+     "gasto": 6.97,
+     "impressoes": 347,
+     "cliques": 33,
+     "cliquesLink": 38,
+     "ctr": 9.51,
+     "cpc": 0.18,
+     "conversas": 0,
+     "compras": 0
+    },
+    {
+     "codigo": "T1-AMPLO",
+     "nome": "LK-T1-WPP-PLATAFORMA-AMPLO",
+     "destino": "WhatsApp",
+     "cor": "#E67E22",
+     "gasto": 0,
+     "impressoes": 0,
+     "cliques": 0,
+     "cliquesLink": 0,
+     "ctr": null,
+     "cpc": null,
+     "conversas": 0,
+     "compras": 0
+    },
+    {
+     "codigo": "T2-AMPLO",
+     "nome": "LK-T2-WPP-IMPRIMIR-AMPLO",
+     "destino": "WhatsApp",
+     "cor": "#8B5CF6",
+     "gasto": 0,
+     "impressoes": 0,
+     "cliques": 0,
+     "cliquesLink": 0,
+     "ctr": null,
+     "cpc": null,
+     "conversas": 0,
+     "compras": 0
+    },
+    {
+     "codigo": "T3-AMPLO",
+     "nome": "LK-T3-WPP-CAPA-AMPLO",
+     "destino": "WhatsApp",
+     "cor": "#6FA800",
+     "gasto": 0,
+     "impressoes": 0,
+     "cliques": 0,
+     "cliquesLink": 0,
+     "ctr": null,
+     "cpc": null,
+     "conversas": 0,
+     "compras": 0
+    },
+    {
+     "codigo": "T4-AMPLO",
+     "nome": "LK-T4-SITE-PLATAFORMA-AMPLO",
+     "destino": "Site",
+     "cor": "#2F7FE0",
+     "gasto": 0,
+     "impressoes": 0,
+     "cliques": 0,
+     "cliquesLink": 0,
+     "ctr": null,
+     "cpc": null,
+     "conversas": 0,
+     "compras": 0
+    },
+    {
+     "codigo": "T5-AMPLO",
+     "nome": "LK-T5-SITE-IMPRIMIR-AMPLO",
+     "destino": "Site",
+     "cor": "#D6336C",
+     "gasto": 0,
+     "impressoes": 0,
+     "cliques": 0,
+     "cliquesLink": 0,
+     "ctr": null,
+     "cpc": null,
+     "conversas": 0,
+     "compras": 0
+    }
+   ]
+  },
+  {
+   "data": "2026-12-27",
+   "status": "em andamento",
+   "gasto": 0,
+   "impressoes": 0,
+   "cliques": 0,
+   "cliquesLink": 0,
+   "conversas": 0,
+   "compras": 0,
+   "leads": 0,
+   "checkoutReal": 0,
+   "vendas": 0,
+   "faturamento": 0,
+   "nota": "Primeiro dia cheio do desenho novo. Fecha à meia-noite.",
+   "campanhas": []
+  }
+ ],
+ "caktoViews": [
+  {
+   "produto": "Kit Alfabetização + Caligrafia (Essencial)",
+   "bruto": 3,
+   "teste": 2,
+   "real": 1
+  },
+  {
+   "produto": "Versão Enxuta (downsell)",
+   "bruto": 1,
+   "teste": 1,
+   "real": 0
+  },
+  {
+   "produto": "Matemática Inicial",
+   "bruto": 0,
+   "teste": 0,
+   "real": 0
+  },
+  {
+   "produto": "Planner + Rotina",
+   "bruto": 0,
+   "teste": 0,
+   "real": 0
+  },
+  {
+   "produto": "Letrinhas no Celular",
+   "bruto": 0,
+   "teste": 0,
+   "real": 0
+  },
+  {
+   "produto": "Kit Férias Sem Tela",
+   "bruto": 0,
+   "teste": 0,
+   "real": 0
+  }
+ ],
+ "placements": [
+  {
+   "nome": "Feed do Instagram",
+   "impressoes": 0,
+   "cliques": 0
+  },
+  {
+   "nome": "Stories do Instagram",
+   "impressoes": 0,
+   "cliques": 0
+  },
+  {
+   "nome": "Reels do Instagram",
+   "impressoes": 0,
+   "cliques": 0
+  },
+  {
+   "nome": "Explorar do Instagram",
+   "impressoes": 0,
+   "cliques": 0
+  },
+  {
+   "nome": "Feed do Facebook",
+   "impressoes": 0,
+   "cliques": 0
+  },
+  {
+   "nome": "Stories do Facebook",
+   "impressoes": 0,
+   "cliques": 0
+  },
+  {
+   "nome": "Reels do Facebook",
+   "impressoes": 0,
+   "cliques": 0
+  },
+  {
+   "nome": "Marketplace",
+   "impressoes": 0,
+   "cliques": 0
+  },
+  {
+   "nome": "Coluna da direita",
+   "impressoes": 0,
+   "cliques": 0
+  },
+  {
+   "nome": "Audience Network",
+   "impressoes": 0,
+   "cliques": 0
+  },
+  {
+   "nome": "Messenger",
+   "impressoes": 0,
+   "cliques": 0
+  },
+  {
+   "nome": "WhatsApp Status",
+   "impressoes": 0,
+   "cliques": 0
+  }
+ ],
+ "links": {
+  "pagina": "https://letrinhaskids.vercel.app/",
+  "essencial": "https://pay.cakto.com.br/344g2ir_1550792",
+  "completo": "https://pay.cakto.com.br/swzn8yw_1559296",
+  "especial": "https://pay.cakto.com.br/3s9kx4m_1559323"
+ },
+ "proximosPassos": [
+  {
+   "titulo": "Conferir o saldo da MUSE PRO",
+   "texto": "Depósito de R$ 20 prometido em 26/12 à noite — confirmar se entrou pra não pausar no meio do dia.",
+   "data": "27/12"
+  },
+  {
+   "titulo": "Remarketing pros 3 leads",
+   "texto": "Mensagem do Professor Marcio pros leads de 26/12 que não responderam.",
+   "data": "27/12 ~10h"
+  },
+  {
+   "titulo": "Primeira leitura que vale",
+   "texto": "Fechamento de 27/12: gasto, CTR, CPC, conversas, checkouts e vendas do desenho novo.",
+   "data": "27/12 noite"
+  },
+  {
+   "titulo": "Cortar os perdedores",
+   "texto": "Com o dia fechado: pausar o ângulo mais caro e concentrar no vencedor, com vídeo no mesmo ângulo.",
+   "data": "28/12"
+  },
+  {
+   "titulo": "Automatizar a Cakto",
+   "texto": "Chave de API pelo cofre seguro pra vendas e visualizações entrarem sozinhas.",
+   "data": "27/12"
+  }
+ ]
+}

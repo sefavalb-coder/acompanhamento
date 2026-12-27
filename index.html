@@ -5,239 +5,297 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dashboard Letrinhas Kids</title>
 <style>
-:root{--azul:#2563eb;--coral:#f97362;--verde:#16a34a;--ambar:#d97706;--txt:#1e293b;--mut:#64748b;--linha:#e2e8f0;--fundo:#f8fafc}
+:root{--bg:#EEF3F8;--card:#FFFFFF;--borda:#D8E1EC;--sub:#EAF0F7;--verde:#6FA800;--verde-esc:#4A7A00;--verde-suave:#EDF6DC;--titulo:#17263B;--corpo:#5B6B7F;--sec:#7A8A9E;--azul:#2F7FE0;--ambar-bg:#FFF3D6;--ambar-bd:#F2C14E;--ambar-tx:#8A6100;--vermelho:#D92D20}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--fundo);color:var(--txt);padding-bottom:40px}
-header{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--linha);padding:12px 16px;z-index:10}
-header .top{display:flex;justify-content:space-between;align-items:center;max-width:960px;margin:0 auto}
-.logo{font-weight:900;font-size:1.15rem}.logo .a{color:var(--azul)}.logo .b{color:var(--coral)}
-.selo{background:#dcfce7;color:#166534;font-size:.7rem;font-weight:800;padding:4px 10px;border-radius:99px}
-nav.guias{display:flex;gap:6px;max-width:960px;margin:10px auto 0}
-nav.guias button{flex:1;padding:10px 4px;border:1px solid var(--linha);background:#fff;border-radius:10px;font-weight:700;font-size:.9rem;cursor:pointer;color:var(--mut)}
-nav.guias button.ativa{background:var(--azul);color:#fff;border-color:var(--azul)}
-main{max-width:960px;margin:0 auto;padding:16px}
-section.card{background:#fff;border:1px solid var(--linha);border-radius:14px;padding:16px;margin-bottom:14px}
-h2{font-size:1.05rem;margin-bottom:10px}h3{font-size:.95rem;margin:14px 0 8px}
-p{line-height:1.5}.mut{color:var(--mut);font-size:.88rem}
-.placar{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
-.num{background:var(--fundo);border:1px solid var(--linha);border-radius:12px;padding:12px}
-.num b{display:block;font-size:1.35rem}.num span{font-size:.78rem;color:var(--mut);text-transform:uppercase;letter-spacing:.03em}
-table{width:100%;border-collapse:collapse;font-size:.88rem}
-th,td{padding:8px 6px;border-bottom:1px solid var(--linha);text-align:right;white-space:nowrap}
-th:first-child,td:first-child{text-align:left;white-space:normal}
-.rolagem{overflow-x:auto}
-ul{padding-left:18px;line-height:1.7}
-.barras{display:grid;gap:8px}
-.barra{display:grid;grid-template-columns:130px 1fr 74px;gap:8px;align-items:center;font-size:.82rem}
-.barra .trilho{background:#eef2f7;border-radius:6px;height:18px;overflow:hidden}
-.barra .preenche{height:100%;background:var(--azul);border-radius:6px}
-.barra .preenche.coral{background:var(--coral)}.barra .preenche.verde{background:var(--verde)}
-.funil{display:grid;gap:6px}
-.funil .etapa{background:#eff6ff;border:1px solid #bfdbfe;border-radius:10px;padding:10px;text-align:center}
-.funil .etapa b{font-size:1.2rem;display:block}
-.cal-topo{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
-.cal-topo button{border:1px solid var(--linha);background:#fff;border-radius:8px;padding:6px 14px;font-size:1rem;cursor:pointer}
-.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}
-.cal .dow{text-align:center;font-size:.72rem;color:var(--mut);font-weight:700;padding:4px 0}
-.dia{border:1px solid var(--linha);border-radius:10px;padding:7px 2px;text-align:center;cursor:pointer;background:#fff;min-height:52px}
-.dia b{display:block;font-size:.95rem}.dia small{font-size:.66rem;color:var(--mut)}
-.dia.futuro{opacity:.45}.dia.hoje{outline:2px solid var(--ambar);outline-offset:-2px}
-.dia.sel{background:var(--azul);color:#fff;border-color:var(--azul)}.dia.sel small{color:#dbeafe}
-.dia.vazio{border:none;background:transparent;cursor:default}
-.modos,.atalhos{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
-.modos button,.atalhos button{padding:8px 14px;border:1px solid var(--linha);background:#fff;border-radius:99px;font-weight:700;font-size:.85rem;cursor:pointer;color:var(--mut)}
-.modos button.ativo{background:var(--coral);color:#fff;border-color:var(--coral)}
-.aviso{background:#fffbeb;border:1px solid #fde68a;border-radius:10px;padding:12px}
-footer{text-align:center;color:var(--mut);font-size:.82rem;padding:8px 16px}
+body{background:var(--bg);color:var(--corpo);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:15px;line-height:1.45}
+.wrap{max-width:1000px;margin:0 auto;padding:16px 14px 48px}
+.card{background:var(--card);border:1px solid var(--borda);border-radius:20px;padding:20px;margin-bottom:18px}
+.card.verde{border:1.5px solid var(--verde)}
+h2{color:var(--titulo);font-size:24px;font-weight:800;margin-bottom:6px}
+h3{color:var(--titulo);font-size:18px;font-weight:700;margin-bottom:6px}
+.desc{color:var(--corpo);font-size:15px;margin-bottom:14px}
+.pill{display:inline-flex;align-items:center;gap:7px;background:#E3EAF2;color:var(--titulo);border-radius:999px;padding:5px 13px;font-size:12px;font-weight:700;letter-spacing:.04em}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--verde);display:inline-block}
+.topo{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:8px}
+.pequeno{font-size:13px;color:var(--sec)}
+.grade2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.grade3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.grade4{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+@media(max-width:720px){.grade2,.grade3,.grade4{grid-template-columns:1fr 1fr}}
+@media(max-width:460px){.grade3{grid-template-columns:1fr 1fr}}
+.sub{background:var(--sub);border-radius:14px;padding:14px}
+.sub b{color:var(--titulo)}
+.check{color:var(--verde);font-weight:800}
+.rotulo{font-size:11px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--sec)}
+.kpi{font-size:32px;font-weight:800;color:var(--titulo);font-variant-numeric:tabular-nums;line-height:1.15}
+.guias{position:sticky;top:8px;z-index:10;background:var(--card);border:1px solid var(--borda);border-radius:999px;padding:5px;display:flex;gap:5px;margin-bottom:18px;box-shadow:0 2px 10px rgba(23,38,59,.06)}
+.guia{flex:1;border:0;background:transparent;color:var(--corpo);font:inherit;font-weight:700;font-size:15px;padding:10px 6px;border-radius:999px;cursor:pointer}
+.guia.ativa{background:var(--verde);color:#fff}
+.nova{background:var(--verde-suave);color:var(--verde-esc);font-size:10px;font-weight:800;border-radius:999px;padding:2px 7px;margin-left:5px;vertical-align:2px}
+.guia.ativa .nova{background:rgba(255,255,255,.3);color:#fff}
+.selo{display:inline-block;border-radius:999px;padding:2px 10px;font-size:12px;font-weight:700;background:var(--sub);color:var(--corpo)}
+.selo.ativa{background:var(--verde-suave);color:var(--verde-esc)}
+.selo.pausada{background:#FDECEA;color:var(--vermelho)}
+.selo.ambar{background:var(--ambar-bg);color:var(--ambar-tx);border:1px solid var(--ambar-bd)}
+.ambar{background:var(--ambar-bg);border:1px solid var(--ambar-bd);color:var(--ambar-tx);border-radius:14px;padding:14px;margin-top:12px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{text-align:left;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--sec);padding:8px 6px;border-bottom:1px solid var(--borda)}
+td{padding:9px 6px;border-bottom:1px solid #E7EDF4;color:var(--corpo);font-variant-numeric:tabular-nums}
+td b{color:var(--titulo)}
+.camp{border:1px solid var(--borda);border-radius:16px;padding:16px;margin-bottom:12px}
+.camp .cab{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:6px}
+.camp .nome{color:var(--titulo);font-weight:800;font-size:16px}
+.ponto{width:11px;height:11px;border-radius:50%;display:inline-block}
+.metricas{font-size:14px;margin:6px 0}
+.leitura{font-size:14px}
+.leitura b{color:var(--titulo)}
+.barra{height:12px;background:var(--sub);border-radius:999px;overflow:hidden}
+.barra>i{display:block;height:100%;border-radius:999px}
+.linha-barra{display:grid;grid-template-columns:110px 1fr 120px;gap:10px;align-items:center;margin:9px 0;font-size:13px}
+@media(max-width:560px){.linha-barra{grid-template-columns:78px 1fr 96px}}
+a{color:var(--azul);text-decoration:none;word-break:break-all}
+.btn{background:var(--verde);color:#fff;border:0;border-radius:999px;padding:9px 18px;font:inherit;font-weight:700;cursor:pointer}
+.btn.sec{background:var(--card);color:var(--corpo);border:1px solid var(--borda)}
+.seg{display:inline-flex;background:var(--sub);border-radius:999px;padding:4px;gap:4px}
+.seg button{border:0;background:transparent;font:inherit;font-weight:700;color:var(--corpo);padding:8px 16px;border-radius:999px;cursor:pointer}
+.seg button.ativo{background:var(--verde);color:#fff}
+.atalhos{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.cal .dow{text-align:center;font-size:11px;font-weight:700;letter-spacing:.06em;color:var(--sec);padding:4px 0}
+.dia{background:var(--sub);border:2px solid transparent;border-radius:12px;padding:8px 2px;text-align:center;cursor:pointer;color:var(--titulo);font-weight:700;font-size:15px}
+.dia small{display:block;font-size:11px;font-weight:600;color:var(--sec)}
+.dia.futuro{opacity:.45}
+.dia.hoje{border-color:var(--ambar-bd)}
+.dia.sel{background:var(--verde);color:#fff}
+.dia.sel small{color:#fff}
+.dia.vazio{background:transparent;cursor:default}
+.tag-hoje{background:var(--ambar-bg);color:var(--ambar-tx);font-size:9px;font-weight:800;border-radius:999px;padding:1px 6px}
+.funil-etapa{margin:10px 0}
+.funil-etapa .cab{display:flex;justify-content:space-between;font-size:14px;margin-bottom:4px}
+.funil-etapa .cab b{color:var(--titulo)}
+.rec{border-left:5px solid var(--verde);background:var(--sub);border-radius:12px;padding:13px 15px;margin-bottom:10px}
+.rec b{color:var(--titulo)}
+ol.passos{list-style:none;counter-reset:p}
+ol.passos li{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid #E7EDF4}
+ol.passos li:last-child{border-bottom:0}
+ol.passos .n{background:var(--verde-suave);color:var(--verde-esc);font-weight:800;border-radius:50%;width:28px;height:28px;flex:0 0 28px;display:flex;align-items:center;justify-content:center}
+ol.passos b{color:var(--titulo)}
+ol.passos .data{margin-left:auto;flex:0 0 auto}
+.glosa b{color:var(--titulo)}
 .oculto{display:none}
+.erro{background:#FDECEA;border:1px solid var(--vermelho);color:var(--vermelho);border-radius:14px;padding:16px}
+svg text{font-family:Inter,system-ui,sans-serif}
 </style>
 </head>
 <body>
-<header>
-  <div class="top"><div class="logo"><span class="a">Letrinhas</span> <span class="b">Kids</span></div><span class="selo">TESTE RODANDO</span></div>
-  <nav class="guias">
-    <button id="btn-placar" class="ativa" onclick="guia('placar')">Placar</button>
-    <button id="btn-analise" onclick="guia('analise')">Análise gráfica</button>
-    <button id="btn-diario" onclick="guia('diario')">Diário</button>
-  </nav>
-</header>
-<main>
-  <div id="erro" class="card oculto"><p>Não consegui carregar os dados agora. Atualiza a página daqui a pouco.</p></div>
-
-  <div id="guia-placar">
-    <section class="card">
-      <h2>Desenho novo no ar — 26/12 à noite</h2>
-      <ul>
-        <li>Página nova com header/logo e “saiba mais”: <b>Essencial de R$ 39,90 por R$ 19,90</b></li>
-        <li><b>Completo de R$ 120,00 por R$ 84,50</b>, sem valores individuais no card</li>
-        <li>Pop-up no clique do Essencial: Completo por <b>R$ 59,90</b></li>
-        <li>Bumps e upsell só aparecem no checkout; sem isca de amostra grátis no anúncio</li>
-        <li>Atendimento do <b>Professor Marcio</b> no WhatsApp, amostra oferecida dentro da conversa</li>
-      </ul>
-    </section>
-    <section class="card">
-      <h2>Placar de hoje <span class="mut" id="hoje-data"></span></h2>
-      <div class="placar" id="placar-hoje"></div>
-      <p class="mut" style="margin-top:10px">8 campanhas ativas a R$ 10/dia na conta MUSE PRO (T3/T4/T5 originais + 5 clones AMPLO).</p>
-    </section>
-    <section class="card">
-      <h2>Campanhas — fechamento de 26/12</h2>
-      <div class="rolagem"><table id="tab-campanhas"></table></div>
-    </section>
-    <section class="card">
-      <h2>Marco zero e metas</h2>
-      <p>Marco zero: 26/12/2026 às 01h28, tudo zerado, saldo pré-pago de R$ 11,50.</p>
-      <p style="margin-top:6px">Metas do teste: <b>CPA até R$ 10–14</b> por venda e <b>ticket médio de R$ 25–30</b> com bumps/upsell.</p>
-    </section>
-  </div>
-
-  <div id="guia-analise" class="oculto">
-    <section class="card"><h2>Gasto por campanha — 26/12</h2><div class="barras" id="graf-gasto"></div></section>
-    <section class="card"><h2>CTR por campanha — 26/12</h2><div class="barras" id="graf-ctr"></div><p class="mut" style="margin-top:8px">CTR acima de 2% é bom; abaixo de 1%, criativo morto.</p></section>
-    <section class="card"><h2>CPC por campanha — 26/12</h2><div class="barras" id="graf-cpc"></div></section>
-    <section class="card"><h2>Funil — 26/12</h2><div class="funil" id="funil"></div>
-      <p class="mut" style="margin-top:8px">Leitura: o anúncio atrai clique barato e com CTR alto; o gargalo está entre o clique e o pagamento. Por isso o desenho novo mexeu em página, planos e abordagem.</p></section>
-    <section class="card"><h2>WhatsApp × Site — 26/12</h2><div id="wpp-site"></div></section>
-    <section class="card"><h2>Campanha por campanha</h2><div id="explicacoes"></div></section>
-    <section class="card"><h2>Glossário</h2>
-      <ul>
-        <li><b>CTR</b> — cliques ÷ impressões. Mede se o criativo chama atenção.</li>
-        <li><b>CPC</b> — custo por clique no link. Quanto custa trazer a pessoa.</li>
-        <li><b>CPM</b> — custo por mil impressões. Preço do público.</li>
-        <li><b>CPA</b> — custo por venda. Meta aqui: até R$ 10–14.</li>
-      </ul></section>
-  </div>
-
-  <div id="guia-diario" class="oculto">
-    <section class="card">
-      <h2>Diário — seletor de dias</h2>
-      <div class="modos">
-        <button id="modo-um" class="ativo" onclick="modo('um')">Um dia</button>
-        <button id="modo-somar" onclick="modo('somar')">Somar dias</button>
-      </div>
-      <div class="atalhos">
-        <button onclick="atalho('hoje')">Hoje</button>
-        <button onclick="atalho('ontem')">Ontem</button>
-        <button onclick="atalho('7dias')">Últimos 7 dias</button>
-        <button onclick="atalho('todos')">Todos com dados</button>
-        <button onclick="atalho('limpar')">Limpar</button>
-      </div>
-      <div class="cal-topo">
-        <button onclick="mes(-1)">‹</button><b id="cal-titulo"></b><button onclick="mes(1)">›</button>
-      </div>
-      <div class="cal" id="calendario"></div>
-    </section>
-    <section class="card" id="diario-resultado"></section>
-  </div>
-</main>
-<footer id="rodape"></footer>
+<div class="wrap" id="app"><p class="pequeno">Carregando dados…</p></div>
 <script>
-let D=null, modoAtual='um', selecionados=new Set(), calAno, calMes;
-const $=id=>document.getElementById(id);
-const brl=v=>'R$ '+Number(v||0).toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2});
-const num=v=>Number(v||0).toLocaleString('pt-BR');
-const pct=v=>v==null?'—':Number(v).toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2})+'%';
-const curto=n=>n.replace('LK-','');
-function guia(g){['placar','analise','diario'].forEach(x=>{$('guia-'+x).classList.toggle('oculto',x!==g);$('btn-'+x).classList.toggle('ativa',x===g);});window.scrollTo(0,0);}
-fetch('dados.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json();}).then(d=>{D=d;montar();}).catch(()=>$('erro').classList.remove('oculto'));
-function montar(){
-  const h=D.hoje;
-  $('hoje-data').textContent='· '+h.data.split('-').reverse().join('/');
-  $('placar-hoje').innerHTML=[['Gasto hoje',brl(h.gasto)],['Impressões',num(h.impressoes)],['Cliques',num(h.cliques)],['Leads WhatsApp',num(h.leads)],['Vendas',num(h.vendas)]].map(x=>`<div class="num"><span>${x[0]}</span><b>${x[1]}</b></div>`).join('');
-  $('tab-campanhas').innerHTML='<tr><th>Campanha</th><th>Destino</th><th>Gasto</th><th>Impr.</th><th>Cliques</th><th>CTR</th><th>CPC</th></tr>'+
-    D.campanhas.map(c=>`<tr><td>${curto(c.nome)}<br><small class="mut">${c.criativo||''}</small></td><td>${c.destino||''}</td><td>${brl(c.gasto)}</td><td>${num(c.impressoes)}</td><td>${num(c.cliquesLink)}</td><td>${pct(c.ctr)}</td><td>${c.cpc==null?'—':brl(c.cpc)}</td></tr>`).join('');
-  barras('graf-gasto',D.campanhas,c=>c.gasto,c=>brl(c.gasto),'');
-  barras('graf-ctr',D.campanhas.filter(c=>c.ctr!=null),c=>c.ctr,c=>pct(c.ctr),'coral');
-  barras('graf-cpc',D.campanhas.filter(c=>c.cpc!=null),c=>c.cpc,c=>brl(c.cpc),'verde');
-  const f=D.historico.find(x=>x.data==='2026-12-26')||{impressoes:0,cliques:0,leads:0,checkoutReal:0,vendas:0,gasto:0};
-  $('funil').innerHTML=[['Impressões',f.impressoes],['Cliques no link',f.cliques],['Leads no WhatsApp',f.leads],['Checkout real visto',f.checkoutReal],['Vendas',f.vendas]].map(x=>`<div class="etapa"><b>${num(x[1])}</b>${x[0]}</div>`).join('');
-  const soma=ds=>D.campanhas.filter(c=>c.destino===ds).reduce((a,c)=>({g:a.g+c.gasto,i:a.i+c.impressoes,cl:a.cl+c.cliquesLink}),{g:0,i:0,cl:0});
-  const w=soma('WhatsApp'),s=soma('Site');
-  $('wpp-site').innerHTML=`<div class="rolagem"><table><tr><th>Destino</th><th>Gasto</th><th>Impr.</th><th>Cliques</th><th>CPC médio</th></tr>
-    <tr><td>WhatsApp</td><td>${brl(w.g)}</td><td>${num(w.i)}</td><td>${num(w.cl)}</td><td>${w.cl?brl(w.g/w.cl):'—'}</td></tr>
-    <tr><td>Site</td><td>${brl(s.g)}</td><td>${num(s.i)}</td><td>${num(s.cl)}</td><td>${s.cl?brl(s.g/s.cl):'—'}</td></tr></table></div>
-    <p class="mut" style="margin-top:8px">Site traz clique muito mais barato; WhatsApp traz conversa. Os dois seguem no teste com o desenho novo.</p>`;
-  const exp={
-   'LK-T5-SITE-IMPRIMIR':'Ângulo vencedor: mãe imprimindo em casa, entendimento instantâneo e CTR mais alto do teste. Próximo passo: vídeo curto nesse mesmo ângulo e concentrar orçamento se converter.',
-   'LK-T3-WPP-CAPA':'Trouxe as conversas do dia, mas clique caro. Próximo passo: manter com abordagem nova do Professor Marcio e medir custo por conversa.',
-   'LK-T4-SITE-PLATAFORMA':'Clique baratíssimo, mas intenção fraca: curiosidade pela plataforma. Próximo passo: segurar orçamento pequeno; plataforma é diferencial do Completo, não isca.',
-   'LK-T2-WPP-IMPRIMIR':'Não entregou na segmentação antiga. Pausada; o clone AMPLO assume o ângulo com público amplo.',
-   'LK-T1-WPP-PLATAFORMA':'Zero entrega na segmentação antiga. Pausada; o clone AMPLO assume.'};
-  $('explicacoes').innerHTML=D.campanhas.map(c=>{
-    const t=exp[c.nome]||'Clone com público amplo (18–65+, todos os gêneros, termos escolares), publicado na noite de 26/12. Ainda sem entrega registrada; primeiro dia cheio é 27/12.';
-    return `<h3>${curto(c.nome)} <span class="mut">· ${c.destino||''} · ${c.criativo||''}</span></h3><p>${t}</p><p class="mut">26/12: ${brl(c.gasto)} · ${num(c.impressoes)} impr. · ${num(c.cliquesLink)} cliques · CTR ${pct(c.ctr)}</p>`;}).join('');
-  const hoje=new Date(D.hoje.data+'T12:00:00');calAno=hoje.getFullYear();calMes=hoje.getMonth();
-  selecionados=new Set([D.hoje.data]);calendario();resultado();
-  $('rodape').textContent='Última atualização: '+new Date(D.atualizadoEm).toLocaleString('pt-BR')+' · atualiza a cada 30 minutos';
-}
-function barras(id,lista,valor,rotulo,classe){
-  const max=Math.max(...lista.map(valor),0.0001);
-  $(id).innerHTML=lista.map(c=>`<div class="barra"><span>${curto(c.nome)}</span><div class="trilho"><div class="preenche ${classe}" style="width:${Math.max(valor(c)/max*100,valor(c)>0?2:0)}%"></div></div><span>${rotulo(c)}</span></div>`).join('')||'<p class="mut">Sem dados ainda.</p>';
-}
-function modo(m){modoAtual=m;$('modo-um').classList.toggle('ativo',m==='um');$('modo-somar').classList.toggle('ativo',m==='somar');
-  if(m==='um'&&selecionados.size>1)selecionados=new Set([[...selecionados].sort().pop()]);
-  calendario();resultado();}
-function mes(d){calMes+=d;if(calMes<0){calMes=11;calAno--;}if(calMes>11){calMes=0;calAno++;}calendario();}
-function iso(a,m,d){return a+'-'+String(m+1).padStart(2,'0')+'-'+String(d).padStart(2,'0');}
-function calendario(){
-  const meses=['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
-  $('cal-titulo').textContent=meses[calMes]+' de '+calAno;
-  const primeiro=new Date(calAno,calMes,1).getDay(), dias=new Date(calAno,calMes+1,0).getDate();
-  let html=['dom','seg','ter','qua','qui','sex','sáb'].map(d=>`<div class="dow">${d}</div>`).join('');
-  for(let i=0;i<primeiro;i++)html+='<div class="dia vazio"></div>';
-  for(let d=1;d<=dias;d++){
-    const data=iso(calAno,calMes,d), reg=D.historico.find(x=>x.data===data);
-    const futuro=data>D.hoje.data;
-    html+=`<div class="dia${futuro?' futuro':''}${data===D.hoje.data?' hoje':''}${selecionados.has(data)?' sel':''}" onclick="clicaDia('${data}')"><b>${d}</b><small>${reg?brl(reg.gasto):(futuro?'ainda não':'—')}</small></div>`;
-  }
-  $('calendario').innerHTML=html;
-}
-function clicaDia(data){
-  if(modoAtual==='um')selecionados=new Set([data]);
-  else if(selecionados.has(data))selecionados.delete(data);else selecionados.add(data);
-  calendario();resultado();
-}
-function atalho(tipo){
-  const hoje=D.hoje.data, d=new Date(hoje+'T12:00:00');
-  const fmt=x=>x.getFullYear()+'-'+String(x.getMonth()+1).padStart(2,'0')+'-'+String(x.getDate()).padStart(2,'0');
-  if(tipo==='hoje'){modoAtual='um';selecionados=new Set([hoje]);}
-  else if(tipo==='ontem'){const o=new Date(d);o.setDate(o.getDate()-1);modoAtual='um';selecionados=new Set([fmt(o)]);}
-  else if(tipo==='7dias'){modoAtual='somar';selecionados=new Set();for(let i=0;i<7;i++){const x=new Date(d);x.setDate(x.getDate()-i);selecionados.add(fmt(x));}}
-  else if(tipo==='todos'){modoAtual='somar';selecionados=new Set(D.historico.map(x=>x.data));}
-  else selecionados=new Set();
-  $('modo-um').classList.toggle('ativo',modoAtual==='um');$('modo-somar').classList.toggle('ativo',modoAtual==='somar');
-  calendario();resultado();
-}
-function resultado(){
-  const el=$('diario-resultado'), dias=[...selecionados].sort();
-  if(!dias.length){el.innerHTML='<h2>Nenhum dia selecionado</h2><p class="mut">Toca num dia do calendário pra ver os números dele.</p>';return;}
-  const regs=dias.map(data=>({data,reg:D.historico.find(x=>x.data===data)}));
-  const comDados=regs.filter(x=>x.reg), semDados=regs.filter(x=>!x.reg);
-  if(modoAtual==='um'){
-    const r0=regs[0], rot=r0.data.split('-').reverse().join('/');
-    if(!r0.reg){el.innerHTML=`<h2>${rot}</h2><div class="aviso">${r0.data>D.hoje.data?'Esse dia ainda não chegou — sem número nenhum por enquanto.':'Sem dados registrados nesse dia.'}</div>`;return;}
-    el.innerHTML=`<h2>${rot} <span class="mut">· ${r0.reg.status||''}</span></h2>`+placarDia(r0.reg)+tabelaCampanhas(r0.reg.campanhas||[]);
-    return;
-  }
-  const tot=comDados.reduce((a,x)=>({gasto:a.gasto+x.reg.gasto,impressoes:a.impressoes+x.reg.impressoes,cliques:a.cliques+x.reg.cliques,leads:a.leads+(x.reg.leads||0),vendas:a.vendas+(x.reg.vendas||0)}),{gasto:0,impressoes:0,cliques:0,leads:0,vendas:0});
-  const porCamp={};
-  comDados.forEach(x=>(x.reg.campanhas||[]).forEach(c=>{const p=porCamp[c.nome]||(porCamp[c.nome]={nome:c.nome,gasto:0,impressoes:0,cliquesLink:0});p.gasto+=c.gasto;p.impressoes+=c.impressoes;p.cliquesLink+=c.cliquesLink;}));
-  const camps=Object.values(porCamp).map(c=>({nome:c.nome,gasto:c.gasto,impressoes:c.impressoes,cliquesLink:c.cliquesLink,ctr:c.impressoes?c.cliquesLink/c.impressoes*100:null})).sort((a,b)=>b.gasto-a.gasto);
-  el.innerHTML=`<h2>Análise somada — ${dias.length} dia(s)</h2>`+
-    (semDados.length?`<div class="aviso" style="margin-bottom:12px">${semDados.length} dia(s) marcado(s) ainda sem dados: ${semDados.map(x=>x.data.split('-').reverse().join('/')).join(', ')}.</div>`:'')+
-    placarDia(tot)+'<h3>Campanhas somadas</h3>'+tabelaCampanhas(camps)+
-    '<h3>Dia a dia dentro da soma</h3><div class="rolagem"><table><tr><th>Dia</th><th>Gasto</th><th>Impr.</th><th>Cliques</th><th>Leads</th><th>Vendas</th></tr>'+
-    regs.map(x=>`<tr><td>${x.data.split('-').reverse().join('/')}</td>${x.reg?`<td>${brl(x.reg.gasto)}</td><td>${num(x.reg.impressoes)}</td><td>${num(x.reg.cliques)}</td><td>${num(x.reg.leads)}</td><td>${num(x.reg.vendas)}</td>`:'<td colspan="5" class="mut">sem dados</td>'}</tr>`).join('')+'</table></div>';
-}
-function placarDia(r){
-  const ctr=r.impressoes?r.cliques/r.impressoes*100:null, cpc=r.cliques?r.gasto/r.cliques:null;
-  return '<div class="placar">'+[['Gasto',brl(r.gasto)],['Impressões',num(r.impressoes)],['Cliques',num(r.cliques)],['CTR',pct(ctr)],['CPC',cpc==null?'—':brl(cpc)],['Leads',num(r.leads)],['Vendas',num(r.vendas)]].map(x=>`<div class="num"><span>${x[0]}</span><b>${x[1]}</b></div>`).join('')+'</div>';
-}
-function tabelaCampanhas(camps){
-  if(!camps.length)return '<p class="mut" style="margin-top:10px">Sem campanhas registradas nesse período ainda.</p>';
-  return '<div class="rolagem" style="margin-top:12px"><table><tr><th>Campanha</th><th>Gasto</th><th>Impr.</th><th>Cliques</th><th>CTR</th></tr>'+
-    camps.map(c=>`<tr><td>${curto(c.nome)}</td><td>${brl(c.gasto)}</td><td>${num(c.impressoes)}</td><td>${num(c.cliquesLink)}</td><td>${pct(c.ctr)}</td></tr>`).join('')+'</table></div>';
-}
+"use strict";
+const $=s=>document.querySelector(s);
+const brl=v=>v==null?"—":"R$ "+Number(v).toFixed(2).replace(".",",");
+const num=v=>v==null?"—":Number(v).toLocaleString("pt-BR");
+const pct=v=>v==null?"—":Number(v).toFixed(2).replace(".",",")+"%";
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let D=null,guia="placar",modo="um",sel=new Set(),mesAtual=null;
+const hojeISO=()=>D.hoje.data;
+const histData=d=>D.historico.find(h=>h.data===d);
+function fmtData(iso){const[a,m,d]=iso.split("-");return d+"/"+m}
+function fmtLonga(iso){const dt=new Date(iso+"T12:00:00");return dt.toLocaleDateString("pt-BR",{weekday:"short",day:"2-digit",month:"2-digit"}).replace(".","")}
+function somaDias(datas){
+ const r={gasto:0,impressoes:0,cliques:0,cliquesLink:0,conversas:0,compras:0,leads:0,checkoutReal:0,vendas:0,faturamento:0,campanhas:{},comDados:0,semDados:[]};
+ for(const d of datas){const h=histData(d);if(!h){r.semDados.push(d);continue}r.comDados++;
+  for(const k of["gasto","impressoes","cliques","cliquesLink","conversas","compras","leads","checkoutReal","vendas","faturamento"])r[k]+=h[k]||0;
+  for(const c of h.campanhas||[]){const x=r.campanhas[c.codigo]??={codigo:c.codigo,nome:c.nome,destino:c.destino,cor:c.cor,gasto:0,impressoes:0,cliques:0,cliquesLink:0,conversas:0,compras:0};
+   for(const k of["gasto","impressoes","cliques","cliquesLink","conversas","compras"])x[k]+=c[k]||0;r.campanhas[c.codigo]=x}}
+ r.ctr=r.impressoes?r.cliques/r.impressoes*100:null;r.cpc=r.cliquesLink?r.gasto/r.cliquesLink:null;
+ r.cpm=r.impressoes?r.gasto/r.impressoes*1000:null;
+ return r}
+function kpi(rotulo,valor,nota){return `<div class="sub"><div class="rotulo">${rotulo}</div><div class="kpi">${valor}</div><div class="pequeno">${nota}</div></div>`}
+function cabecalho(){
+ const dt=new Date(D.atualizadoEm);
+ const quando=dt.toLocaleDateString("pt-BR",{day:"2-digit",month:"2-digit"})+", "+dt.toLocaleTimeString("pt-BR",{hour:"2-digit",minute:"2-digit"});
+ const sub=[["Página de vendas nova","Header com logo, hero sem preço na cara, dois cards com “saiba mais” pro conteúdo módulo a módulo (1 a 6, até o certificado). Bumps e upsell saíram da página: aparecem só no checkout."],
+ ["Dois planos","Essencial de R$ 39,90 por R$ 19,90. Completo — tudo do Essencial + Matemática Inicial + Planner + Kit Férias + app interativo — de R$ 120,00 por R$ 84,50, sem valores individuais no card."],
+ ["Pop-up de upgrade","Clicou pra comprar o Essencial, o pop-up oferece o Completo de R$ 84,50 por R$ 59,90."],
+ ["Cakto pronta","Completo (R$ 84,50) e Oferta Especial (R$ 59,90) ativos, com os 5 módulos de entrega anexados e publicados nos dois — inclusive o PDF da plataforma com o link real, sem placeholder."],
+ ["API de Conversões resolvida","Token novo gerado (sem expirar, antigo intacto) e cadastrado nos dois produtos novos: “navegador + servidor”, Purchase só quando pago — igual aos 6 antigos. Zero pendência no funil."],
+ ["Atendimento: Professor Marcio","Nome fictício no WhatsApp, sem isca de amostra. A amostra é oferecida dentro da conversa, como prova. Remarketing agendado pra 27/12 por volta das 10h pros 3 leads de 26/12."]];
+ return `<div class="topo"><span class="pill"><span class="dot"></span>TESTE RODANDO</span><span class="pequeno">Última leitura · ${quando}</span></div>
+ <p class="pequeno" style="margin-bottom:14px">Atualiza sozinha a cada 30 minutos. Métricas de hoje, conta ${esc(D.conta)}.</p>
+ <section class="card verde"><h2>📈 Desenho novo no ar — 26/12 à noite</h2>
+ <p class="desc">Tudo que mudou depois do marco zero, pra ninguém se perder: 27/12 é o primeiro dia cheio desse desenho (público amplo, página de dois planos com pop-up, sem isca de amostra).</p>
+ <div class="grade2">${sub.map(s=>`<div class="sub"><span class="check">✓</span> <b>${s[0]}</b><br>${s[1]}</div>`).join("")}</div></section>
+ <nav class="guias">${[["placar","▦ Placar"],["analise","📊 Análise"],["diario","🗓 Diário"]].map(g=>`<button class="guia ${guia===g[0]?"ativa":""}" onclick="trocaGuia('${g[0]}')">${g[1]}${g[0]==="diario"?'<span class="nova">NOVA</span>':""}</button>`).join("")}</nav>`}
+function trocaGuia(g){guia=g;render();window.scrollTo({top:0,behavior:"smooth"})}
+function placar(){
+ const h=D.hoje,ontem=histData("2026-12-26");
+ const ativas=D.campanhas.filter(c=>c.status==="Ativa");
+ const camps=D.campanhas.map(c=>{const o=(ontem?.campanhas||[]).find(x=>x.codigo===c.codigo);
+  return `<div class="camp" style="border-left:5px solid ${c.cor}"><div class="cab"><span class="ponto" style="background:${c.cor}"></span><span class="nome">${c.codigo} · ${esc(c.nome)}</span><span class="selo ${c.status==="Ativa"?"ativa":"pausada"}">${c.status}</span><span class="selo">${brl(c.orcamento)}/dia</span><span class="selo">${esc(c.destino)} · ${esc(c.criativo)}</span></div>
+  <div class="metricas">Hoje: gasto <b>${brl(c.gasto)}</b> · impressões ${num(c.impressoes)} · cliques ${num(c.cliques)} (link ${num(c.cliquesLink)}) · CTR ${pct(c.ctr)} · CPC ${brl(c.cpc)} · CPM ${brl(c.cpm)}${c.destino==="WhatsApp"?" · conversas "+num(c.conversas):" · compras (pixel) "+num(c.compras)}</div>
+  ${o?`<div class="pequeno">26/12: gasto ${brl(o.gasto)} · ${num(o.impressoes)} impressões · ${num(o.cliquesLink)} cliques no link · CTR ${pct(o.ctr)} · CPC ${brl(o.cpc)}</div>`:""}
+  <p class="leitura"><b>Leitura:</b> ${esc(c.leitura)}</p></div>`}).join("");
+ const views=D.caktoViews.map(v=>`<tr><td><b>${esc(v.produto)}</b></td><td>${v.bruto}</td><td>−${v.teste}</td><td><b>${v.real}</b></td></tr>`).join("");
+ const totBruto=D.caktoViews.reduce((a,v)=>a+v.bruto,0),totTeste=D.caktoViews.reduce((a,v)=>a+v.teste,0),totReal=D.caktoViews.reduce((a,v)=>a+v.real,0);
+ const plac=[["Impressões","#6FA800",h.impressoes],["Cliques no link","#2F7FE0",h.cliquesLink],["Conversas / leads","#8B5CF6",h.leads],["Checkouts (Cakto)","#E67E22",h.checkoutReal],["Vendas","#D6336C",h.vendas]];
+ const maxF=Math.max(1,...plac.map(p=>p[2]));
+ return `<section class="card verde"><span class="selo ativa">● TESTE RODANDO — ${ativas.length} CAMPANHAS ATIVAS</span>
+ <h2 style="margin-top:8px">Placar de hoje — ${fmtLonga(h.data)}</h2>
+ <p class="desc">Gasto ${brl(h.gasto)} · impressões ${num(h.impressoes)} · cliques no link ${num(h.cliquesLink)} · CTR ${pct(h.ctr)} · CPC ${brl(h.cpc)} · conversas ${num(h.conversas)} · compras (pixel) ${num(h.compras)}</p>
+ <div class="grade4">${kpi("Compras (pixel)",num(h.compras),"CPA — (meta R$ 10–14)")}${kpi("Leads WhatsApp",num(h.leads),"conversas iniciadas: "+num(h.conversas))}${kpi("Checkout real Cakto",num(h.checkoutReal),"teste interno já descontado")}${kpi("Vendas Cakto",num(h.vendas),"faturamento "+brl(h.faturamento))}</div>
+ <div class="ambar"><b>Leitura do placar:</b> 27/12 é o primeiro dia cheio do desenho novo. Ontem (26/12, desenho antigo até a noite) fechou com ${brl(ontem.gasto)} gastos, ${num(ontem.impressoes)} impressões, ${num(ontem.cliques)} cliques, ${ontem.leads} leads, ${ontem.checkoutReal} checkout real e ${ontem.vendas} vendas.</div></section>
+ <section class="card"><h2>🚩 Marco zero — 26/12, 01h28</h2><p class="desc">O ponto de partida, pra ninguém se perder nos dados.</p>
+ <div class="grade2"><div class="sub"><b>Naquele momento</b><br>5 campanhas ativas a R$ 10/dia, gasto R$ 0,02, 9 impressões, 0 cliques, 0 vendas. Saldo pré-pago R$ 11,50.</div>
+ <div class="sub"><b>Metas do teste</b><br>CPA até R$ 10–14 por venda · ticket médio R$ 25–30 com bumps/upsell · CTR acima de 1% é saudável.</div>
+ <div class="sub"><b>Regra dos números</b><br>Visualização de teste interno nunca conta como cliente: kit −2, versão enxuta −1, sempre descontado.</div>
+ <div class="sub"><b>Desenho antigo × novo</b><br>26/12 rodou com amostra grátis no anúncio e público estreito. O desenho novo (amplo, dois planos, Professor Marcio) vale a partir de 27/12.</div></div></section>
+ <section class="card"><h2>🪙 Visualizações na Cakto — teste descontado</h2><p class="desc">Bruto da Cakto menos o nosso teste interno = cliente real.</p>
+ <table><tr><th>Produto</th><th>Bruto</th><th>Teste</th><th>Real</th></tr>${views}<tr><td><b>Total</b></td><td><b>${totBruto}</b></td><td><b>−${totTeste}</b></td><td><b>${totReal}</b></td></tr></table></section>
+ <section class="card"><h2>🎯 As campanhas</h2><p class="desc">${ativas.length} ativas a R$ 10/dia cada (${brl(ativas.length*10)}/dia somados) + T1/T2 originais pausadas. Todas otimizam pra compra no pixel, inclusive as de WhatsApp.</p>${camps}</section>
+ <section class="card"><h2>⚙️ Conta, pixel e funil</h2><p class="desc">O que está conectado. Purchase só dispara quando o pagamento confirma — nunca ao gerar o Pix.</p>
+ <table><tr><th>Item</th><th>Status</th><th>Detalhe</th></tr>
+ <tr><td><b>Conta de anúncios</b></td><td>✓ Conectada</td><td>${esc(D.conta)} — leitura automática a cada 30 minutos</td></tr>
+ <tr><td><b>Pixel Letrinhas Kids</b></td><td>✓ Instalado</td><td>PageView e InitiateCheckout na página; Purchase via Cakto</td></tr>
+ <tr><td><b>API de Conversões</b></td><td>✓ Ativa</td><td>Navegador + servidor nos 8 produtos da Cakto, token sem expiração</td></tr>
+ <tr><td><b>WhatsApp de vendas</b></td><td>✓ Conectado</td><td>Atendimento Professor Marcio, seg–sáb 8h–20h</td></tr>
+ <tr><td><b>Cakto</b></td><td>✓ Integrada</td><td>Essencial, Completo e Oferta Especial ativos com entrega</td></tr>
+ <tr><td><b>UTM Pro</b></td><td>✓ Configurado</td><td>UTMs dinâmicas nas campanhas de site; página registrada nos produtos</td></tr></table>
+ <h3 style="margin-top:18px">Funil de hoje</h3>
+ ${plac.map(p=>`<div class="funil-etapa"><div class="cab"><span>${p[0]}</span><b>${num(p[2])}</b></div><div class="barra"><i style="width:${p[2]/maxF*100}%;background:${p[1]}"></i></div></div>`).join("")}
+ <div class="grade3" style="margin-top:12px"><div class="sub"><div class="rotulo">CTR</div><b>${pct(h.ctr)}</b> <span class="pequeno">(meta ≥ 1%)</span></div><div class="sub"><div class="rotulo">Clique → checkout</div><b>—</b> <span class="pequeno">(meta ≥ 10%)</span></div><div class="sub"><div class="rotulo">Checkout → venda</div><b>—</b> <span class="pequeno">(meta ≥ 25%)</span></div></div>
+ <h3 style="margin-top:18px">Links do teste</h3><div class="grade2">
+ <div class="sub"><b>Página de vendas</b><br><a href="${D.links.pagina}" target="_blank" rel="noopener">${D.links.pagina}</a><br><span class="pequeno">Dois planos, pop-up de upgrade no Essencial.</span></div>
+ <div class="sub"><b>Checkout Essencial — R$ 19,90</b><br><a href="${D.links.essencial}" target="_blank" rel="noopener">${D.links.essencial}</a></div>
+ <div class="sub"><b>Checkout Completo — R$ 84,50</b><br><a href="${D.links.completo}" target="_blank" rel="noopener">${D.links.completo}</a></div>
+ <div class="sub"><b>Oferta Especial (pop-up) — R$ 59,90</b><br><a href="${D.links.especial}" target="_blank" rel="noopener">${D.links.especial}</a></div></div></section>
+ <section class="card"><h2>📱 Onde o anúncio aparece</h2><p class="desc">Posicionamentos habilitados (Advantage+). Preenche com a entrega do dia.</p>
+ <table><tr><th>Posicionamento</th><th>Impressões</th><th>Cliques</th><th>CTR</th></tr>
+ ${D.placements.map(p=>`<tr><td><b>${esc(p.nome)}</b></td><td>${num(p.impressoes)}</td><td>${num(p.cliques)}</td><td>${p.impressoes?pct(p.cliques/p.impressoes*100):"—"}</td></tr>`).join("")}</table></section>
+ <section class="card"><h2>✅ Próximos passos</h2><ol class="passos">
+ ${D.proximosPassos.map((p,i)=>`<li><span class="n">${i+1}</span><span><b>${esc(p.titulo)}</b><br>${esc(p.texto)}</span><span class="selo data">${esc(p.data)}</span></li>`).join("")}</ol></section>
+ <section class="card"><h2>Como ler este placar</h2><p>“—” é número que ainda não existe (sem impressão não há CTR; sem compra não há CPA), nunca zero disfarçado. Pixel conta intenção; Cakto conta dinheiro. Quando os dois discordarem, acredite na Cakto e investigue o pixel. Teste interno sempre descontado.</p></section>`}
+function fonteAnalise(){
+ if(D.hoje.gasto>0)return{rotulo:"hoje, "+fmtLonga(D.hoje.data),camps:D.campanhas,tot:D.hoje};
+ const f=[...D.historico].reverse().find(h=>h.gasto>0);
+ return{rotulo:"fechamento de "+fmtLonga(f.data),camps:f.campanhas.map(c=>({...c,orcamento:10,objetivo:(D.campanhas.find(x=>x.codigo===c.codigo)||{}).objetivo||"",leitura:(D.campanhas.find(x=>x.codigo===c.codigo)||{}).leitura||"",status:(D.campanhas.find(x=>x.codigo===c.codigo)||{}).status||""})),tot:f}}
+function barras(camps,campo,fmt,maximo){
+ const max=maximo||Math.max(0.0001,...camps.map(c=>c[campo]||0));
+ return camps.map(c=>`<div class="linha-barra"><span><span class="ponto" style="background:${c.cor}"></span> ${c.codigo}</span><div class="barra"><i style="width:${(c[campo]||0)/max*100}%;background:${c.cor}"></i></div><span>${fmt(c[campo])}</span></div>`).join("")}
+function analise(){
+ const{rotulo,camps,tot}=fonteAnalise();
+ const wpp=camps.filter(c=>c.destino==="WhatsApp").reduce((a,c)=>a+c.gasto,0);
+ const site=camps.filter(c=>c.destino==="Site").reduce((a,c)=>a+c.gasto,0);
+ const totG=wpp+site||1;
+ const ranking=[...camps].sort((a,b)=>(b.ctr??-1)-(a.ctr??-1));
+ const funil=[["Impressões","#6FA800",tot.impressoes],["Cliques no link","#2F7FE0",tot.cliquesLink],["Leads / conversas","#8B5CF6",tot.leads],["Checkouts reais (Cakto)","#E67E22",tot.checkoutReal],["Vendas","#D6336C",tot.vendas]];
+ const maxF=Math.max(1,...funil.map(f=>f[2]));
+ const pontos=camps.filter(c=>c.ctr!=null&&c.cpc!=null);
+ const maxCpc=Math.max(1,...pontos.map(c=>c.cpc)),maxCtr=Math.max(2,...pontos.map(c=>c.ctr));
+ const mapa=`<svg viewBox="0 0 320 220" width="100%" role="img" aria-label="Mapa CTR por CPC">
+ <rect x="40" y="10" width="130" height="90" fill="#EDF6DC" rx="8"/><text x="48" y="28" font-size="11" fill="#4A7A00" font-weight="700">canto bom</text>
+ <line x1="40" y1="190" x2="305" y2="190" stroke="#D8E1EC"/><line x1="40" y1="10" x2="40" y2="190" stroke="#D8E1EC"/>
+ <text x="250" y="210" font-size="11" fill="#7A8A9E">CPC →</text><text x="4" y="20" font-size="11" fill="#7A8A9E">CTR ↑</text>
+ ${pontos.map(c=>`<circle cx="${40+c.cpc/maxCpc*260}" cy="${190-c.ctr/maxCtr*175}" r="8" fill="${c.cor}"/><text x="${48+c.cpc/maxCpc*260}" y="${194-c.ctr/maxCtr*175}" font-size="11" font-weight="700" fill="#17263B">${c.codigo}</text>`).join("")}</svg>`;
+ const dias=D.historico.filter(h=>h.gasto>0||h.data===D.hoje.data);
+ const maxDia=Math.max(1,...dias.map(d=>d.gasto));
+ const evolucao=`<svg viewBox="0 0 320 180" width="100%" role="img" aria-label="Evolução dia a dia">
+ ${dias.map((d,i)=>{const x=50+i*(240/Math.max(1,dias.length-1||1)),y=150-d.gasto/maxDia*120;return `<circle cx="${x}" cy="${y}" r="6" fill="${d.data===D.hoje.data?"#F2C14E":"#6FA800"}"/><text x="${x-16}" y="${y-12}" font-size="11" font-weight="700" fill="#17263B">${brl(d.gasto)}</text><text x="${x-16}" y="170" font-size="11" fill="#7A8A9E">${fmtData(d.data)}</text>`}).join("")}
+ ${dias.length>1?`<polyline fill="none" stroke="#6FA800" stroke-width="2.5" points="${dias.map((d,i)=>`${50+i*(240/(dias.length-1))},${150-d.gasto/maxDia*120}`).join(" ")}"/>`:""}</svg>`;
+ const recs=[["#6FA800","Se o CPA ficar entre R$ 10–14","Manter e confirmar com o segundo dia antes de escalar. Escala é com dinheiro de venda, aos poucos."],
+ ["#F2C14E","Se houver clique e nenhum checkout","O problema é a página, não o anúncio. Revisar hero, planos e botão antes de mexer em campanha."],
+ ["#D92D20","Se houver checkout e nenhuma venda","Preço ou confiança. Conferir checkout no celular, Pix e garantia perto do botão."],
+ ["#2F7FE0","Se um ângulo não entregar ou custar caro","Pausar o perdedor e concentrar no vencedor. CTR abaixo de 1% é criativo morto; próximo criativo é vídeo do ângulo vencedor."]];
+ const glosa=[["CTR","Cliques ÷ impressões. Mede se o anúncio chama atenção. Meta ≥ 1%."],["CPC","Custo por clique no link."],["CPM","Custo por mil impressões. Mede o preço do leilão."],["CPA","Custo por compra. Meta R$ 10–14; decide a escala."],["Conversa","Conversa iniciada no WhatsApp a partir do anúncio."],["Checkout real","Visualização da página de pagamento na Cakto, sem o teste interno."],["Marco zero","26/12, 01h28: números registrados pra não se perder."],["Pixel","Conta intenção. Quem conta dinheiro é a Cakto."],["API de Conversões","Envia o evento pelo servidor também, pra não perder compra."],["Público amplo","18–65+, todos os gêneros, termos de escola. O algoritmo acha o público pelo criativo."],["Pop-up de upgrade","Quem clica no Essencial recebe o Completo por R$ 59,90."],["Professor Marcio","Atendente fictício do WhatsApp; amostra oferecida na conversa, não no anúncio."]];
+ return `<section class="card"><h2>📊 Análise gráfica</h2><p class="desc">Os mesmos números do Placar, desenhados — ${rotulo}. Hoje ainda sem gasto, a análise mostra o último fechamento.</p>
+ <div class="grade4">${kpi("Gasto",brl(tot.gasto),"8 ativas × R$ 10/dia")}${kpi("Cliques no link",num(tot.cliquesLink),"CTR "+pct(tot.impressoes?tot.cliques/tot.impressoes*100:null)+" · CPC "+brl(tot.cliquesLink?tot.gasto/tot.cliquesLink:null))}${kpi("Conversas / leads",num(tot.leads),"custo por lead "+(tot.leads?brl(wpp/tot.leads):"—"))}${kpi("Compras (pixel)",num(tot.compras),"CPA — · meta R$ 10–14")}</div></section>
+ <section class="card"><h3>Gasto por campanha</h3><p class="desc">Onde o orçamento foi. Barra cheia = maior gasto do período.</p>${barras(camps,"gasto",brl)}
+ <p class="pequeno">Total do período: ${brl(camps.reduce((a,c)=>a+c.gasto,0))} (soma das campanhas; o fechamento do dia pode diferir por consolidação da Meta).</p></section>
+ <div class="grade2"><section class="card"><h3>CTR por campanha</h3><p class="desc">Quem chama atenção. Meta ≥ 1%.</p>${barras(camps,"ctr",pct)}</section>
+ <section class="card"><h3>CPC por campanha</h3><p class="desc">Quanto custa cada clique no link.</p>${barras(camps,"cpc",brl)}</section></div>
+ <section class="card"><h3>Funil visual</h3><p class="desc">Cada barra é uma etapa; a largura é a proporção da primeira.</p>
+ ${funil.map((f,i)=>`<div class="funil-etapa"><div class="cab"><span>${f[0]}</span><b>${num(f[2])}${i&&funil[i-1][2]?" · "+pct(f[2]/funil[i-1][2]*100)+" da anterior":""}</b></div><div class="barra"><i style="width:${f[2]/maxF*100}%;background:${f[1]}"></i></div></div>`).join("")}
+ <p class="pequeno">Metas: CTR ≥ 1% · clique → checkout ≥ 10% · checkout → venda ≥ 25% · CPA R$ 10–14. O gargalo de 26/12 foi entre clique e pagamento, não no anúncio.</p></section>
+ <div class="grade2"><section class="card"><h3>WhatsApp × Site</h3><p class="desc">Pra onde o gasto foi: conversa ou página.</p>
+ <div class="barra" style="height:22px;display:flex"><i style="width:${wpp/totG*100}%;background:#6FA800"></i><i style="width:${site/totG*100}%;background:#2F7FE0"></i></div>
+ <p style="margin-top:10px"><span class="ponto" style="background:#6FA800"></span> WhatsApp ${brl(wpp)} · ${pct(wpp/totG*100)}<br><span class="ponto" style="background:#2F7FE0"></span> Site ${brl(site)} · ${pct(site/totG*100)}</p></section>
+ <section class="card"><h3>Mapa CTR × CPC</h3><p class="desc">Cada ponto é uma campanha. Canto bom: CTR alto e CPC baixo.</p>${mapa}</section></div>
+ <section class="card"><h3>Evolução dia a dia</h3><p class="desc">Gasto por dia. Âmbar = hoje, ainda parcial.</p>${evolucao}</section>
+ <section class="card"><h3>Ranking das campanhas</h3><p class="desc">Ordenado por CTR.</p>
+ <table><tr><th>#</th><th>Campanha</th><th>CTR</th><th>CPC</th><th>Gasto</th><th>Cliques link</th></tr>
+ ${ranking.map((c,i)=>`<tr><td>${i+1}</td><td><span class="ponto" style="background:${c.cor}"></span> <b>${c.codigo}</b> · ${esc(c.nome)}</td><td>${pct(c.ctr)}</td><td>${brl(c.cpc)}</td><td>${brl(c.gasto)}</td><td>${num(c.cliquesLink)}</td></tr>`).join("")}</table></section>
+ <section class="card"><h3>Campanha por campanha</h3><p class="desc">As métricas que decidem o destino de cada uma — ${rotulo}.</p>
+ ${camps.map(c=>`<div class="camp" style="border-left:5px solid ${c.cor}"><div class="cab"><span class="nome">${c.codigo} · ${esc(c.nome)}</span><span class="selo ${c.status==="Ativa"?"ativa":"pausada"}">${c.status}</span><span class="selo">${brl(c.orcamento)}/dia</span></div>
+ <p class="pequeno">Objetivo: ${esc(c.objetivo)}</p>
+ <div class="grade4" style="margin:10px 0">${kpi("Gasto",brl(c.gasto),"")}${kpi("Impressões",num(c.impressoes),"")}${kpi("Cliques link",num(c.cliquesLink),"")}${kpi("CTR",pct(c.ctr),"")}${kpi("CPC",brl(c.cpc),"")}${kpi("CPM",brl(c.impressoes?c.gasto/c.impressoes*1000:null),"")}${c.destino==="WhatsApp"?kpi("Conversas",num(c.conversas),"")+kpi("Custo/conversa",c.conversas?brl(c.gasto/c.conversas):"—",""):kpi("Compras (pixel)",num(c.compras),"")+kpi("CPA",c.compras?brl(c.gasto/c.compras):"—","meta R$ 10–14")}</div>
+ <div class="barra"><i style="width:${Math.min(100,c.gasto/c.orcamento*100)}%;background:${c.cor}"></i></div>
+ <p class="pequeno">${brl(c.gasto)} de ${brl(c.orcamento)} do orçamento do dia</p>
+ <p class="leitura"><b>Leitura:</b> ${esc(c.leitura)}</p></div>`).join("")}</section>
+ <section class="card"><h3>💡 Recomendações</h3><p class="desc">Decidido antes do dado chegar, pra não decidir no impulso.</p>
+ ${recs.map(r=>`<div class="rec" style="border-left-color:${r[0]}"><b>${r[1]}</b><br>${r[2]}</div>`).join("")}</section>
+ <section class="card"><h3>Glossário rápido</h3><div class="grade2">${glosa.map(g=>`<div class="glosa"><b>${g[0]}</b> — ${g[1]}</div>`).join("")}</div></section>`}
+function diario(){
+ if(!mesAtual)mesAtual=D.hoje.data.slice(0,7);
+ if(!sel.size)sel=new Set(["2026-12-26"]);
+ const[ano,mes]=mesAtual.split("-").map(Number);
+ const primeiro=new Date(ano,mes-1,1),diasMes=new Date(ano,mes,0).getDate();
+ const offset=(primeiro.getDay()+6)%7;
+ const nomeMes=primeiro.toLocaleDateString("pt-BR",{month:"long",year:"numeric"});
+ let cal=["SEG","TER","QUA","QUI","SEX","SÁB","DOM"].map(d=>`<div class="dow">${d}</div>`).join("");
+ for(let i=0;i<offset;i++)cal+=`<div class="dia vazio"></div>`;
+ for(let d=1;d<=diasMes;d++){const iso=`${ano}-${String(mes).padStart(2,"0")}-${String(d).padStart(2,"0")}`;
+  const h=histData(iso),futuro=iso>D.hoje.data;
+  cal+=`<div class="dia ${futuro?"futuro":""} ${iso===D.hoje.data?"hoje":""} ${sel.has(iso)?"sel":""}" onclick="clicaDia('${iso}')">${d}<small>${h?brl(h.gasto):futuro?"·":"—"}</small>${iso===D.hoje.data?'<span class="tag-hoje">HOJE</span>':""}</div>`}
+ const datas=[...sel].sort(),s=somaDias(datas);
+ const titulo=modo==="um"?(datas[0]?"Dia "+fmtLonga(datas[0]):"Nenhum dia"):"Análise somada — "+datas.length+" dia(s)";
+ const camps=Object.values(s.campanhas).sort((a,b)=>b.gasto-a.gasto);
+ const hist=D.historico,maxDia=Math.max(1,...hist.map(h=>h.gasto));
+ const comCtr=hist.filter(h=>h.impressoes>0);
+ const comparador=hist.filter(h=>h.status==="fechado").length>=2?comparar():`<p>Com o segundo fechamento, o comparador abre aqui: gasto, CTR, CPC, conversas e compras lado a lado. Pra somar vários dias de uma vez, usa o “Somar dias” no calendário.</p>`;
+ return `<section class="card"><h2>🗓 Escolhe os dias</h2><p class="desc">Toca num dia pra ver só ele. Dia que ainda não chegou já tá no calendário — clicando nele, não aparece dado inventado.</p>
+ <div class="seg"><button class="${modo==="um"?"ativo":""}" onclick="modo='um';render()">Um dia</button><button class="${modo==="somar"?"ativo":""}" onclick="modo='somar';render()">Somar dias</button></div>
+ <div class="atalhos"><button class="btn sec" onclick="atalho('hoje')">Hoje</button><button class="btn sec" onclick="atalho('ontem')">Ontem</button><button class="btn sec" onclick="atalho('7')">Últimos 7 dias</button><button class="btn sec" onclick="atalho('todos')">Todos com dados</button><button class="btn sec" style="color:var(--vermelho)" onclick="sel=new Set();render()">Limpar</button></div>
+ <div class="topo"><button class="btn sec" onclick="mudaMes(-1)">‹</button><b style="color:var(--titulo);text-transform:capitalize">${nomeMes}</b><button class="btn sec" onclick="mudaMes(1)">›</button></div>
+ <div class="cal">${cal}</div>
+ <p class="pequeno" style="margin-top:10px">Valor embaixo do dia = gasto daquele dia. Contorno âmbar = hoje (parcial, fecha à meia-noite). Mostrando: ${datas.map(fmtLonga).join(", ")||"nada"}.</p></section>
+ <section class="card"><h2>${titulo}</h2>
+ ${s.comDados===0?`<div class="ambar">Esse dia ainda não chegou ou não tem dado registrado — nada inventado aqui.</div>`:""}
+ ${s.semDados.length?`<div class="ambar">Aviso: ${s.semDados.map(fmtLonga).join(", ")} sem dados ainda, fora da soma.</div>`:""}
+ <div class="grade4">${kpi("Gasto",brl(s.gasto),"no período selecionado")}${kpi("Impressões",num(s.impressoes),num(s.cliques)+" cliques · "+num(s.cliquesLink)+" no link")}${kpi("CTR / CPC",pct(s.ctr),"CPC "+brl(s.cpc)+" · CPM "+brl(s.cpm))}${kpi("Compras (pixel)",num(s.compras),"meta CPA R$ 10–14")}${kpi("Leads WhatsApp",num(s.leads),"anotado no fechamento")}${kpi("Checkout real Cakto",num(s.checkoutReal),"teste interno já descontado")}${kpi("Vendas Cakto",num(s.vendas),"faturamento "+brl(s.faturamento))}${kpi("Campanhas",num(camps.length),"no período selecionado")}</div>
+ <p class="pequeno" style="margin-top:10px">“—” é número impossível de calcular (ex.: CPA sem compra), nunca zero disfarçado. CTR e CPC são recalculados da soma, não média de médias.</p>
+ <h3 style="margin-top:16px">Campanhas do período</h3>
+ ${camps.length?camps.map(c=>`<div class="camp" style="border-left:5px solid ${c.cor}"><div class="cab"><span class="selo">${c.codigo}</span><span class="selo ${c.destino==="WhatsApp"?"ativa":""}">${c.destino}</span><span style="margin-left:auto"><b style="color:var(--titulo)">${brl(c.gasto)}</b></span></div>
+ <div class="pequeno">${esc(c.nome)} · ${num(c.impressoes)} impressões · ${num(c.cliques)} cliques (${num(c.cliquesLink)} no link) · CTR ${pct(c.impressoes?c.cliques/c.impressoes*100:null)} · CPC ${c.cliquesLink?brl(c.gasto/c.cliquesLink):"—"} · ${c.destino==="WhatsApp"?num(c.conversas)+" conversas":num(c.compras)+" compras"}</div></div>`).join(""):"<p class='pequeno'>Sem campanhas com dado no período.</p>"}
+ ${datas.map(d=>{const h=histData(d);return h&&h.nota?`<div class="sub" style="background:var(--verde-suave);margin-top:10px"><b>${fmtLonga(d)}:</b> ${esc(h.nota)}</div>`:""}).join("")}
+ ${modo==="somar"&&datas.length>1?`<h3 style="margin-top:16px">Dia a dia dentro da soma</h3><table><tr><th>Dia</th><th>Gasto</th><th>Impressões</th><th>Cliques</th><th>Leads</th><th>Vendas</th></tr>${datas.map(d=>{const h=histData(d);return `<tr><td><b>${fmtLonga(d)}</b></td><td>${h?brl(h.gasto):"—"}</td><td>${h?num(h.impressoes):"—"}</td><td>${h?num(h.cliques):"—"}</td><td>${h?num(h.leads):"—"}</td><td>${h?num(h.vendas):"—"}</td></tr>`}).join("")}</table>`:""}
+ </section>
+ <section class="card"><h2>Histórico todo</h2><p class="desc">Um fechamento por dia, gravado a cada leitura da Meta (fuso de São Paulo).</p>
+ <div class="grade4">${kpi("Dias registrados",num(hist.length),"desde "+fmtLonga(hist[0].data))}${kpi("Gasto somado",brl(hist.reduce((a,h)=>a+h.gasto,0)),"todos os dias da guia")}${kpi("Compras (pixel)",num(hist.reduce((a,h)=>a+h.compras,0)),"meta CPA R$ 10–14")}${kpi("Leads WhatsApp",num(hist.reduce((a,h)=>a+h.leads,0)),"anotados no fechamento")}</div>
+ <h3 style="margin-top:16px">Gasto por dia</h3><p class="pequeno">Verde = selecionado. Âmbar = hoje, ainda parcial.</p>
+ ${hist.map(h=>`<div class="linha-barra"><span>${fmtLonga(h.data)}</span><div class="barra"><i style="width:${h.gasto/maxDia*100}%;background:${h.data===D.hoje.data?"#F2C14E":sel.has(h.data)?"#6FA800":"#B9C6D6"}"></i></div><span>${brl(h.gasto)}</span></div>`).join("")}
+ <h3 style="margin-top:16px">CTR por dia</h3>
+ ${comCtr.length>=2?comCtr.map(h=>`<div class="linha-barra"><span>${fmtLonga(h.data)}</span><div class="barra"><i style="width:${Math.min(100,h.cliques/h.impressoes*1000)}%;background:#2F7FE0"></i></div><span>${pct(h.cliques/h.impressoes*100)}</span></div>`).join(""):`<p class="pequeno">A curva aparece com pelo menos 2 dias com entrega. Dia sem impressão fica com buraco, não com zero. ${comCtr.length?fmtLonga(comCtr[0].data)+": CTR "+pct(comCtr[0].cliques/comCtr[0].impressoes*100)+".":""}</p>`}
+ </section>
+ <section class="card"><h2>Comparar dois dias</h2>${comparador}</section>`}
+function comparar(){
+ const f=D.historico.filter(h=>h.status==="fechado"),a=f[f.length-2],b=f[f.length-1];
+ const linha=(rot,va,vb,fmt)=>`<tr><td><b>${rot}</b></td><td>${fmt(va)}</td><td>${fmt(vb)}</td><td>${va==null||vb==null?"—":(vb-va>=0?"+":"")+fmt(vb-va)}</td></tr>`;
+ return `<table><tr><th>Métrica</th><th>${fmtLonga(a.data)}</th><th>${fmtLonga(b.data)}</th><th>Diferença</th></tr>
+ ${linha("Gasto",a.gasto,b.gasto,brl)}${linha("Impressões",a.impressoes,b.impressoes,num)}${linha("Cliques",a.cliques,b.cliques,num)}
+ ${linha("CTR",a.impressoes?a.cliques/a.impressoes*100:null,b.impressoes?b.cliques/b.impressoes*100:null,pct)}
+ ${linha("Leads",a.leads,b.leads,num)}${linha("Vendas",a.vendas,b.vendas,num)}</table>`}
+function clicaDia(iso){if(modo==="um")sel=new Set([iso]);else sel.has(iso)?sel.delete(iso):sel.add(iso);render()}
+function mudaMes(n){let[a,m]=mesAtual.split("-").map(Number);m+=n;if(m<1){m=12;a--}if(m>12){m=1;a++}mesAtual=`${a}-${String(m).padStart(2,"0")}`;render()}
+function atalho(t){const hoje=D.hoje.data;
+ if(t==="hoje"){modo="um";sel=new Set([hoje])}
+ else if(t==="ontem"){const d=new Date(hoje+"T12:00:00");d.setDate(d.getDate()-1);modo="um";sel=new Set([d.toISOString().slice(0,10)])}
+ else if(t==="7"){modo="somar";sel=new Set();for(let i=0;i<7;i++){const d=new Date(hoje+"T12:00:00");d.setDate(d.getDate()-i);sel.add(d.toISOString().slice(0,10))}}
+ else{modo="somar";sel=new Set(D.historico.map(h=>h.data))}
+ render()}
+function render(){$("#app").innerHTML=cabecalho()+(guia==="placar"?placar():guia==="analise"?analise():diario())+
+ `<p class="pequeno" style="text-align:center">Dashboard pública Letrinhas Kids · atualiza a cada 30 minutos · última leitura ${new Date(D.atualizadoEm).toLocaleString("pt-BR")}</p>`}
+fetch("dados.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
+ .then(d=>{D=d;render()})
+ .catch(e=>{$("#app").innerHTML=`<div class="erro"><b>Não consegui carregar os dados.</b><br>Tenta de novo em instantes. (${esc(e.message)})</div>`});
 </script>
 </body>
 </html>
