@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-27T23:52:46-03:00",
+ "atualizadoEm": "2026-12-28T00:07:45-03:00",
  "conta": "MUSE PRO",
  "hoje": {
   "data": "2026-12-27",
@@ -11,7 +11,7 @@
   "cpc": 1.45,
   "conversas": 3,
   "compras": 0,
-  "leads": 3,
+  "leads": 4,
   "checkoutReal": 0,
   "vendas": 0,
   "faturamento": 0
@@ -378,18 +378,18 @@
   },
   {
    "data": "2026-12-27",
-   "status": "em andamento",
+   "status": "fechado",
    "gasto": 27.47,
    "impressoes": 1494,
    "cliques": 33,
    "cliquesLink": 19,
    "conversas": 3,
    "compras": 0,
-   "leads": 3,
+   "leads": 4,
    "checkoutReal": 0,
    "vendas": 0,
    "faturamento": 0,
-   "nota": "Leitura das 23h24 (sincronizada às 23h52): R$ 27,47, 1494 impressões, 33 cliques (19 no link), 3 conversas iniciadas (T2-AMPLO2 2, T1-AMPLO2 1), 0 compras/vendas. Leads: Israele e Carine (T2-AMPLO2), Tatielle (T1-AMPLO2, escolheu Essencial e bloqueou). Saldo pré-pago R$ 1,71 na leitura das 19h31. 9 campanhas ativas na leitura (2 UGC ativas, ainda sem gasto); LK-T3-WPP-CAPA original pausada e fora da leitura ativa, com o gasto do dia mantido no total. Checkout Cakto não relido nesta leitura; teste interno segue descontado.",
+   "nota": "Fechamento 27/12: 4 leads (Israele e Carine T2-AMPLO2; Tatielle T1-AMPLO2, escolheu Essencial e bloqueou; Ana Lucia Sbragia T2-AMPLO2 às 21h49, abertura + áudio de chamada, sem resposta até 00h06 de 28/12), 0 vendas, R$ 0 faturamento. Foto 19h31: R$ 26,30, 1.357 impressões, 14 cliques no link, 3 conversas. Leitura Meta mais recente 23h24: R$ 27,47, 1.494 impressões, 19 cliques no link. T3 original pausada ~20h10 pela regra dos R$ 14 sem venda (máx. R$ 16,80). UGC-WPP e UGC-SITE ativas, R$ 0. Saldo R$ 0,20 às 20h14 + depósito de R$ 10 do Sergio na noite de 27/12 (~23h55) para 28/12; depósitos acumulados R$ 59,30. Checkout Cakto não relido no fechamento (não inventado); teste interno segue descontado.",
    "campanhas": [
     {
      "codigo": "T3",
@@ -642,23 +642,23 @@
  },
  "proximosPassos": [
   {
-   "titulo": "Saldo da MUSE PRO",
-   "texto": "Saldo pré-pago R$ 1,71 na leitura das 19h31 de 27/12. Recarga é decisão do Sergio; sem saldo as campanhas pausam.",
-   "data": "27/12 19h31"
+   "titulo": "Teste 28/12 de 1–2h",
+   "texto": "Com o depósito de R$ 10 da noite de 27/12, rodar 1–2h e ler performance; campanha que gastar R$ 3 sem clique trava, sem perguntar, avisando com comparativo.",
+   "data": "28/12 manhã"
   },
   {
-   "titulo": "UGC ativas",
-   "texto": "LK-UGC-WPP e LK-UGC-SITE ativas na leitura das 23h24, ainda sem gasto. Monitorar entrega.",
-   "data": "27/12"
+   "titulo": "Regra dos R$ 14",
+   "texto": "Campanha que gastar R$ 14 sem venda/performance pausa sem perguntar, avisando com comparativo. T3 original já pausada (R$ 16,80); olho na T5 original (máx. R$ 12,69 até 19h31 de 27/12).",
+   "data": "contínuo"
   },
   {
-   "titulo": "Fechar 27/12",
-   "texto": "Fechamento do dia: gasto, cliques no link, conversas, checkouts e vendas. Hoje até 19h31: 3 leads, 0 vendas.",
-   "data": "27/12 noite"
+   "titulo": "Leads pendentes",
+   "texto": "Follow-up leve de Israele, Carine e Ana Lucia; Tatielle bloqueou. Atendimento 24h, escrita/áudio curto revezando.",
+   "data": "28/12"
   },
   {
-   "titulo": "Cortar os perdedores",
-   "texto": "Com o dia fechado: pausar o ângulo mais caro e concentrar no vencedor. T2-AMPLO2 trouxe 2 das 3 conversas de hoje.",
+   "titulo": "Leitura limpa de configuração",
+   "texto": "Fechar divergências entre leituras do Gerenciador (mensagens/títulos) com leitura única limpa, campanhas fora de processamento, gerente/auditor antes do reporte.",
    "data": "28/12"
   },
   {
@@ -667,13 +667,16 @@
    "data": "pendente"
   }
  ],
- "saldoPrePago": 1.71,
+ "saldoPrePago": 0.2,
  "correcoesHoje": [
   "Posicionamentos: só Audience Network e coluna direita excluídos; Marketplace ativo; sem regra de valor.",
   "LK-UGC-SITE corrigida: URL da página, evento Comprar, sem destino WhatsApp, UTMs dinâmicas, público amplo de escola sem maternidade.",
   "Mensagens pré-preenchidas diferentes por campanha de WhatsApp.",
   "Aprimoramentos de criativo desligados, exceto Mídia flexível.",
-  "LK-T2-WPP-IMPRIMIR original excluída; conta limpa com 10 campanhas (8 ativas + 2 UGC em Preparando)."
+  "LK-T2-WPP-IMPRIMIR original excluída; conta limpa com 10 campanhas.",
+  "LK-T3-WPP-CAPA original pausada em 27/12 ~20h10 pela regra dos R$ 14 sem venda (máx. R$ 16,80, 0 vendas).",
+  "LK-UGC-WPP e LK-UGC-SITE ativas (saíram do Preparando), ainda com R$ 0 de gasto em 27/12.",
+  "Atendimento WhatsApp 24h, revezando escrita/áudio curto informal (OGG/Opus); foto de perfil Professor Marcio em sala de aula aplicada."
  ],
  "leadsHoje": [
   {
@@ -688,6 +691,12 @@
    "nome": "Tatielle",
    "campanha": "LK-T1-WPP-PLATAFORMA-AMPLO2",
    "nota": "Escolheu o Essencial e bloqueou."
+  },
+  {
+   "nome": "Ana Lucia Sbragia",
+   "campanha": "LK-T2-WPP-IMPRIMIR-AMPLO2",
+   "nota": "Chegou 21h49; abertura Professor Marcio + áudio de chamada enviados; sem resposta até 00h06 de 28/12."
   }
- ]
+ ],
+ "depositoNoite27": 10
 }
