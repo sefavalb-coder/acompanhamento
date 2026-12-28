@@ -1,14 +1,14 @@
 {
-  "atualizadoEm": "2026-12-28T12:31:31-03:00",
+  "atualizadoEm": "2026-12-28T13:54:29-03:00",
   "conta": "MUSE PRO",
   "hoje": {
     "data": "2026-12-28",
-    "gasto": 8.23,
-    "impressoes": 339,
+    "gasto": 8.3,
+    "impressoes": 345,
     "cliques": 8,
     "cliquesLink": 4,
-    "ctr": 2.36,
-    "cpc": 1.03,
+    "ctr": 2.32,
+    "cpc": 1.04,
     "conversas": 1,
     "compras": 0,
     "leads": 1,
@@ -55,7 +55,7 @@
       "conversas": 0,
       "compras": 0,
       "objetivo": "Venda no site — página de dois planos com pop-up de upgrade.",
-      "leitura": "Ativa; ainda sem gasto nem entrega em 28/12 até a leitura das 12h25."
+      "leitura": "Ativa; ainda sem gasto nem entrega em 28/12 até a leitura das 13h54."
     },
     {
       "codigo": "T5",
@@ -66,7 +66,7 @@
       "orcamento": 10,
       "cor": "#D6336C",
       "gasto": 2.76,
-      "impressoes": 53,
+      "impressoes": 52,
       "cliques": 2,
       "cliquesLink": 1,
       "ctr": 3.85,
@@ -95,7 +95,7 @@
       "conversas": 0,
       "compras": 0,
       "objetivo": "Conversa no WhatsApp — público amplo 18–65+, termos de escola.",
-      "leitura": "Ativa; ainda sem gasto nem entrega em 28/12 até a leitura das 12h25."
+      "leitura": "Ativa; ainda sem gasto nem entrega em 28/12 até a leitura das 13h54."
     },
     {
       "codigo": "T2-AMPLO2",
@@ -115,7 +115,7 @@
       "conversas": 0,
       "compras": 0,
       "objetivo": "Conversa no WhatsApp — público amplo, ângulo imprimir.",
-      "leitura": "Ativa; ainda sem gasto nem entrega em 28/12 até a leitura das 12h25."
+      "leitura": "Ativa; ainda sem gasto nem entrega em 28/12 até a leitura das 13h54."
     },
     {
       "codigo": "T3-AMPLO2",
@@ -125,17 +125,17 @@
       "status": "Ativa",
       "orcamento": 10,
       "cor": "#6FA800",
-      "gasto": 1.7,
-      "impressoes": 106,
+      "gasto": 1.74,
+      "impressoes": 112,
       "cliques": 3,
       "cliquesLink": 1,
-      "ctr": 2.83,
-      "cpc": 0.57,
-      "cpm": 16.04,
+      "ctr": 2.68,
+      "cpc": 0.58,
+      "cpm": 15.54,
       "conversas": 1,
       "compras": 0,
       "objetivo": "Conversa no WhatsApp — público amplo, criativo da capa.",
-      "leitura": "Entregando hoje: 106 impressões, 1 cliques no link até a leitura das 12h25."
+      "leitura": "Entregando hoje: 112 impressões, 1 cliques no link até a leitura das 13h54."
     },
     {
       "codigo": "T4-AMPLO2",
@@ -155,7 +155,7 @@
       "conversas": 0,
       "compras": 0,
       "objetivo": "Venda no site — público amplo, plataforma.",
-      "leitura": "Entregando hoje: 1 impressões, 0 cliques no link até a leitura das 12h25."
+      "leitura": "Entregando hoje: 1 impressões, 0 cliques no link até a leitura das 13h54."
     },
     {
       "codigo": "T5-AMPLO2",
@@ -165,17 +165,17 @@
       "status": "Ativa",
       "orcamento": 10,
       "cor": "#D6336C",
-      "gasto": 3.55,
-      "impressoes": 169,
+      "gasto": 3.58,
+      "impressoes": 170,
       "cliques": 3,
       "cliquesLink": 2,
-      "ctr": 1.78,
-      "cpc": 1.18,
-      "cpm": 21.01,
+      "ctr": 1.76,
+      "cpc": 1.19,
+      "cpm": 21.06,
       "conversas": 0,
       "compras": 0,
       "objetivo": "Venda no site — público amplo, ângulo imprimir.",
-      "leitura": "Entregando hoje: 169 impressões, 2 cliques no link até a leitura das 12h25."
+      "leitura": "Entregando hoje: 170 impressões, 2 cliques no link até a leitura das 13h54."
     },
     {
       "codigo": "UGC-WPP",
@@ -186,7 +186,7 @@
       "orcamento": 10,
       "cor": "#0E9594",
       "objetivo": "Conversa no WhatsApp — vídeo UGC, otimização para Comprar no pixel.",
-      "leitura": "Ativa; ainda sem gasto nem entrega em 28/12 até a leitura das 12h25.",
+      "leitura": "Ativa; ainda sem gasto nem entrega em 28/12 até a leitura das 13h54.",
       "gasto": 0,
       "impressoes": 0,
       "cliques": 0,
@@ -206,7 +206,7 @@
       "orcamento": 10,
       "cor": "#F59E0B",
       "objetivo": "Venda no site — vídeo UGC, evento Comprar, UTMs dinâmicas, público amplo de escola sem maternidade.",
-      "leitura": "Entregando hoje: 10 impressões, 0 cliques no link até a leitura das 12h25.",
+      "leitura": "Entregando hoje: 10 impressões, 0 cliques no link até a leitura das 13h54.",
       "gasto": 0.22,
       "impressoes": 10,
       "cliques": 0,
@@ -536,8 +536,8 @@
     {
       "data": "2026-12-28",
       "status": "em andamento",
-      "gasto": 8.23,
-      "impressoes": 339,
+      "gasto": 8.3,
+      "impressoes": 345,
       "cliques": 8,
       "cliquesLink": 4,
       "conversas": 1,
@@ -546,7 +546,7 @@
       "checkoutReal": 0,
       "vendas": 0,
       "faturamento": 0,
-      "nota": "Dia em andamento, Leitura interna das 12h25 de 28/12: R$ 8,23, 339 impressões, 8 cliques (4 no link), incluindo a T5 original pausada (R$ 2,76). 1 lead (Fabiana Araujo, T3-AMPLO2, chegou 05:43, sem resposta até 09:16); vendas/checkout sem registro novo (Cakto conferida 09:15: 0 vendas; teste interno descontado).",
+      "nota": "Dia em andamento, Leitura interna das 13h54 de 28/12: R$ 8,30, 345 impressões, 8 cliques (4 no link), incluindo a T5 original pausada (R$ 2,76). 1 lead (Fabiana Araujo, T3-AMPLO2, chegou 05:43, sem resposta até 09:16); vendas/checkout sem registro novo (Cakto conferida 09:15: 0 vendas; teste interno descontado).",
       "campanhas": [
         {
           "codigo": "T3",
@@ -582,7 +582,7 @@
           "destino": "Site",
           "cor": "#D6336C",
           "gasto": 2.76,
-          "impressoes": 53,
+          "impressoes": 52,
           "cliques": 2,
           "cliquesLink": 1,
           "ctr": 3.85,
@@ -623,12 +623,12 @@
           "nome": "LK-T3-WPP-CAPA-AMPLO2",
           "destino": "WhatsApp",
           "cor": "#6FA800",
-          "gasto": 1.7,
-          "impressoes": 106,
+          "gasto": 1.74,
+          "impressoes": 112,
           "cliques": 3,
           "cliquesLink": 1,
-          "ctr": 2.83,
-          "cpc": 0.57,
+          "ctr": 2.68,
+          "cpc": 0.58,
           "conversas": 1,
           "compras": 0
         },
@@ -651,12 +651,12 @@
           "nome": "LK-T5-SITE-IMPRIMIR-AMPLO2",
           "destino": "Site",
           "cor": "#D6336C",
-          "gasto": 3.55,
-          "impressoes": 169,
+          "gasto": 3.58,
+          "impressoes": 170,
           "cliques": 3,
           "cliquesLink": 2,
-          "ctr": 1.78,
-          "cpc": 1.18,
+          "ctr": 1.76,
+          "cpc": 1.19,
           "conversas": 0,
           "compras": 0
         },
