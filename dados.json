@@ -1,13 +1,13 @@
 {
-  "atualizadoEm": "2026-12-28T15:24:07-03:00",
+  "atualizadoEm": "2026-12-28T15:54:28-03:00",
   "conta": "MUSE PRO",
   "hoje": {
     "data": "2026-12-28",
     "gasto": 8.3,
-    "impressoes": 346,
+    "impressoes": 348,
     "cliques": 8,
     "cliquesLink": 4,
-    "ctr": 2.31,
+    "ctr": 2.3,
     "cpc": 1.04,
     "conversas": 1,
     "compras": 0,
@@ -55,7 +55,7 @@
       "conversas": 0,
       "compras": 0,
       "objetivo": "Venda no site — página de dois planos com pop-up de upgrade.",
-      "leitura": "Pausada em 28/12 (fora da leitura ativa das 15h24); sem gasto hoje."
+      "leitura": "Pausada em 28/12 (fora da leitura ativa das 15h54); sem gasto hoje."
     },
     {
       "codigo": "T5",
@@ -95,7 +95,7 @@
       "conversas": 0,
       "compras": 0,
       "objetivo": "Conversa no WhatsApp — público amplo 18–65+, termos de escola.",
-      "leitura": "Ativa; ainda sem gasto nem entrega em 28/12 até a leitura das 15h24."
+      "leitura": "Ativa; ainda sem gasto nem entrega em 28/12 até a leitura das 15h54."
     },
     {
       "codigo": "T2-AMPLO2",
@@ -115,7 +115,7 @@
       "conversas": 0,
       "compras": 0,
       "objetivo": "Conversa no WhatsApp — público amplo, ângulo imprimir.",
-      "leitura": "Ativa; ainda sem gasto nem entrega em 28/12 até a leitura das 15h24."
+      "leitura": "Ativa; ainda sem gasto nem entrega em 28/12 até a leitura das 15h54."
     },
     {
       "codigo": "T3-AMPLO2",
@@ -126,16 +126,16 @@
       "orcamento": 10,
       "cor": "#6FA800",
       "gasto": 1.74,
-      "impressoes": 112,
+      "impressoes": 113,
       "cliques": 3,
       "cliquesLink": 1,
-      "ctr": 2.68,
+      "ctr": 2.65,
       "cpc": 0.58,
-      "cpm": 15.54,
+      "cpm": 15.4,
       "conversas": 1,
       "compras": 0,
       "objetivo": "Conversa no WhatsApp — público amplo, criativo da capa.",
-      "leitura": "Entregando hoje: 112 impressões, 1 cliques no link até a leitura das 15h24."
+      "leitura": "Entregando hoje: 113 impressões, 1 cliques no link até a leitura das 15h54."
     },
     {
       "codigo": "T4-AMPLO2",
@@ -155,7 +155,7 @@
       "conversas": 0,
       "compras": 0,
       "objetivo": "Venda no site — público amplo, plataforma.",
-      "leitura": "Entregando hoje: 1 impressões, 0 cliques no link até a leitura das 15h24."
+      "leitura": "Entregando hoje: 1 impressões, 0 cliques no link até a leitura das 15h54."
     },
     {
       "codigo": "T5-AMPLO2",
@@ -166,16 +166,16 @@
       "orcamento": 10,
       "cor": "#D6336C",
       "gasto": 3.58,
-      "impressoes": 171,
+      "impressoes": 172,
       "cliques": 3,
       "cliquesLink": 2,
-      "ctr": 1.75,
+      "ctr": 1.74,
       "cpc": 1.19,
-      "cpm": 20.94,
+      "cpm": 20.81,
       "conversas": 0,
       "compras": 0,
       "objetivo": "Venda no site — público amplo, ângulo imprimir.",
-      "leitura": "Entregando hoje: 171 impressões, 2 cliques no link até a leitura das 15h24."
+      "leitura": "Entregando hoje: 172 impressões, 2 cliques no link até a leitura das 15h54."
     },
     {
       "codigo": "UGC-WPP",
@@ -186,7 +186,7 @@
       "orcamento": 10,
       "cor": "#0E9594",
       "objetivo": "Conversa no WhatsApp — vídeo UGC, otimização para Comprar no pixel.",
-      "leitura": "Ativa; ainda sem gasto nem entrega em 28/12 até a leitura das 15h24.",
+      "leitura": "Ativa; ainda sem gasto nem entrega em 28/12 até a leitura das 15h54.",
       "gasto": 0,
       "impressoes": 0,
       "cliques": 0,
@@ -206,7 +206,7 @@
       "orcamento": 10,
       "cor": "#F59E0B",
       "objetivo": "Venda no site — vídeo UGC, evento Comprar, UTMs dinâmicas, público amplo de escola sem maternidade.",
-      "leitura": "Entregando hoje: 10 impressões, 0 cliques no link até a leitura das 15h24.",
+      "leitura": "Entregando hoje: 10 impressões, 0 cliques no link até a leitura das 15h54.",
       "gasto": 0.22,
       "impressoes": 10,
       "cliques": 0,
@@ -537,7 +537,7 @@
       "data": "2026-12-28",
       "status": "em andamento",
       "gasto": 8.3,
-      "impressoes": 346,
+      "impressoes": 348,
       "cliques": 8,
       "cliquesLink": 4,
       "conversas": 1,
@@ -546,7 +546,7 @@
       "checkoutReal": 0,
       "vendas": 0,
       "faturamento": 0,
-      "nota": "Dia em andamento, Leitura interna das 15h24 de 28/12: R$ 8,30, 346 impressões, 8 cliques (4 no link), incluindo a T5 original pausada (R$ 2,76). Originais T3/T4/T5 pausadas, 7 campanhas ativas. 1 lead (Fabiana Araujo, T3-AMPLO2, chegou 05:43, sem resposta até 09:16); vendas/checkout sem registro novo (Cakto conferida 09:15: 0 vendas; teste interno descontado).",
+      "nota": "Dia em andamento, Leitura interna das 15h54 de 28/12: R$ 8,30, 348 impressões, 8 cliques (4 no link), incluindo a T5 original pausada (R$ 2,76). Originais T3/T4/T5 pausadas, 7 campanhas ativas. 1 lead (Fabiana Araujo, T3-AMPLO2, chegou 05:43, sem resposta até 09:16); vendas/checkout sem registro novo (Cakto conferida 09:15: 0 vendas; teste interno descontado).",
       "campanhas": [
         {
           "codigo": "T3",
@@ -624,10 +624,10 @@
           "destino": "WhatsApp",
           "cor": "#6FA800",
           "gasto": 1.74,
-          "impressoes": 112,
+          "impressoes": 113,
           "cliques": 3,
           "cliquesLink": 1,
-          "ctr": 2.68,
+          "ctr": 2.65,
           "cpc": 0.58,
           "conversas": 1,
           "compras": 0
@@ -652,10 +652,10 @@
           "destino": "Site",
           "cor": "#D6336C",
           "gasto": 3.58,
-          "impressoes": 171,
+          "impressoes": 172,
           "cliques": 3,
           "cliquesLink": 2,
-          "ctr": 1.75,
+          "ctr": 1.74,
           "cpc": 1.19,
           "conversas": 0,
           "compras": 0
