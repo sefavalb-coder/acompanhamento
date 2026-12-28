@@ -1,13 +1,13 @@
 {
- "atualizadoEm": "2026-12-27T21:54:26-03:00",
+ "atualizadoEm": "2026-12-27T22:52:46-03:00",
  "conta": "MUSE PRO",
  "hoje": {
   "data": "2026-12-27",
   "gasto": 27.47,
-  "impressoes": 1490,
+  "impressoes": 1492,
   "cliques": 33,
   "cliquesLink": 19,
-  "ctr": 1.28,
+  "ctr": 1.27,
   "cpc": 1.45,
   "conversas": 3,
   "compras": 0,
@@ -35,7 +35,7 @@
    "conversas": 0,
    "compras": 0,
    "objetivo": "Conversa no WhatsApp — criativo da capa, atendimento Professor Marcio.",
-   "leitura": "Pausada e fora da leitura ativa das 21h54; gasto do dia mantido no total (R$ 9,62, 283 impressões, 3 cliques no link, 0 conversas hoje)."
+   "leitura": "Pausada e fora da leitura ativa das 22h24; gasto do dia mantido no total (R$ 9,62, 283 impressões, 3 cliques no link, 0 conversas hoje)."
   },
   {
    "codigo": "T4",
@@ -106,12 +106,12 @@
    "orcamento": 10,
    "cor": "#8B5CF6",
    "gasto": 3.02,
-   "impressoes": 261,
+   "impressoes": 262,
    "cliques": 8,
    "cliquesLink": 3,
-   "ctr": 3.07,
+   "ctr": 3.05,
    "cpc": 0.38,
-   "cpm": 11.57,
+   "cpm": 11.53,
    "conversas": 2,
    "compras": 0,
    "objetivo": "Conversa no WhatsApp — público amplo, ângulo imprimir.",
@@ -126,16 +126,16 @@
    "orcamento": 10,
    "cor": "#6FA800",
    "gasto": 0.69,
-   "impressoes": 106,
+   "impressoes": 107,
    "cliques": 4,
    "cliquesLink": 1,
-   "ctr": 3.77,
+   "ctr": 3.74,
    "cpc": 0.17,
-   "cpm": 6.51,
+   "cpm": 6.45,
    "conversas": 0,
    "compras": 0,
    "objetivo": "Conversa no WhatsApp — público amplo, criativo da capa.",
-   "leitura": "Entregando hoje: 106 impressões, 1 clique no link."
+   "leitura": "Entregando hoje: 107 impressões, 1 clique no link."
   },
   {
    "codigo": "T4-AMPLO2",
@@ -186,7 +186,7 @@
    "orcamento": 10,
    "cor": "#0E9594",
    "objetivo": "Conversa no WhatsApp — vídeo UGC, otimização para Comprar no pixel.",
-   "leitura": "Ativa na leitura das 21h54; ainda sem gasto nem entrega hoje.",
+   "leitura": "Ativa na leitura das 22h24; ainda sem gasto nem entrega hoje.",
    "gasto": 0,
    "impressoes": 0,
    "cliques": 0,
@@ -206,7 +206,7 @@
    "orcamento": 10,
    "cor": "#F59E0B",
    "objetivo": "Venda no site — vídeo UGC, evento Comprar, UTMs dinâmicas, público amplo de escola sem maternidade.",
-   "leitura": "Ativa na leitura das 21h54; ainda sem gasto nem entrega hoje.",
+   "leitura": "Ativa na leitura das 22h24; ainda sem gasto nem entrega hoje.",
    "gasto": 0,
    "impressoes": 0,
    "cliques": 0,
@@ -380,7 +380,7 @@
    "data": "2026-12-27",
    "status": "em andamento",
    "gasto": 27.47,
-   "impressoes": 1490,
+   "impressoes": 1492,
    "cliques": 33,
    "cliquesLink": 19,
    "conversas": 3,
@@ -389,7 +389,7 @@
    "checkoutReal": 0,
    "vendas": 0,
    "faturamento": 0,
-   "nota": "Leitura das 21h54: R$ 27,47, 1490 impressões, 33 cliques (19 no link), 3 conversas iniciadas (T2-AMPLO2 2, T1-AMPLO2 1), 0 compras/vendas. Leads: Israele e Carine (T2-AMPLO2), Tatielle (T1-AMPLO2, escolheu Essencial e bloqueou). Saldo pré-pago R$ 1,71 na leitura das 19h31. 9 campanhas ativas na leitura (2 UGC ativas, ainda sem gasto); LK-T3-WPP-CAPA original pausada e fora da leitura ativa, com o gasto do dia mantido no total. Checkout Cakto não relido nesta leitura; teste interno segue descontado.",
+   "nota": "Leitura das 22h24 (sincronizada às 22h52): R$ 27,47, 1492 impressões, 33 cliques (19 no link), 3 conversas iniciadas (T2-AMPLO2 2, T1-AMPLO2 1), 0 compras/vendas. Leads: Israele e Carine (T2-AMPLO2), Tatielle (T1-AMPLO2, escolheu Essencial e bloqueou). Saldo pré-pago R$ 1,71 na leitura das 19h31. 9 campanhas ativas na leitura (2 UGC ativas, ainda sem gasto); LK-T3-WPP-CAPA original pausada e fora da leitura ativa, com o gasto do dia mantido no total. Checkout Cakto não relido nesta leitura; teste interno segue descontado.",
    "campanhas": [
     {
      "codigo": "T3",
@@ -453,10 +453,10 @@
      "destino": "WhatsApp",
      "cor": "#8B5CF6",
      "gasto": 3.02,
-     "impressoes": 261,
+     "impressoes": 262,
      "cliques": 8,
      "cliquesLink": 3,
-     "ctr": 3.07,
+     "ctr": 3.05,
      "cpc": 0.38,
      "conversas": 2,
      "compras": 0
@@ -467,10 +467,10 @@
      "destino": "WhatsApp",
      "cor": "#6FA800",
      "gasto": 0.69,
-     "impressoes": 106,
+     "impressoes": 107,
      "cliques": 4,
      "cliquesLink": 1,
-     "ctr": 3.77,
+     "ctr": 3.74,
      "cpc": 0.17,
      "conversas": 0,
      "compras": 0
@@ -648,7 +648,7 @@
   },
   {
    "titulo": "UGC ativas",
-   "texto": "LK-UGC-WPP e LK-UGC-SITE ativas na leitura das 21h54, ainda sem gasto. Monitorar entrega.",
+   "texto": "LK-UGC-WPP e LK-UGC-SITE ativas na leitura das 22h24, ainda sem gasto. Monitorar entrega.",
    "data": "27/12"
   },
   {
