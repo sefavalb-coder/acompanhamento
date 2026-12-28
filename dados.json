@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-28T14:24:26-03:00",
+  "atualizadoEm": "2026-12-28T14:54:06-03:00",
   "conta": "MUSE PRO",
   "hoje": {
     "data": "2026-12-28",
@@ -55,7 +55,7 @@
       "conversas": 0,
       "compras": 0,
       "objetivo": "Venda no site — página de dois planos com pop-up de upgrade.",
-      "leitura": "Pausada em 28/12 (fora da leitura ativa das 14h24); sem gasto hoje."
+      "leitura": "Pausada em 28/12 (fora da leitura ativa das 14h54); sem gasto hoje."
     },
     {
       "codigo": "T5",
@@ -95,7 +95,7 @@
       "conversas": 0,
       "compras": 0,
       "objetivo": "Conversa no WhatsApp — público amplo 18–65+, termos de escola.",
-      "leitura": "Ativa; ainda sem gasto nem entrega em 28/12 até a leitura das 14h24."
+      "leitura": "Ativa; ainda sem gasto nem entrega em 28/12 até a leitura das 14h54."
     },
     {
       "codigo": "T2-AMPLO2",
@@ -115,7 +115,7 @@
       "conversas": 0,
       "compras": 0,
       "objetivo": "Conversa no WhatsApp — público amplo, ângulo imprimir.",
-      "leitura": "Ativa; ainda sem gasto nem entrega em 28/12 até a leitura das 14h24."
+      "leitura": "Ativa; ainda sem gasto nem entrega em 28/12 até a leitura das 14h54."
     },
     {
       "codigo": "T3-AMPLO2",
@@ -135,7 +135,7 @@
       "conversas": 1,
       "compras": 0,
       "objetivo": "Conversa no WhatsApp — público amplo, criativo da capa.",
-      "leitura": "Entregando hoje: 112 impressões, 1 cliques no link até a leitura das 14h24."
+      "leitura": "Entregando hoje: 112 impressões, 1 cliques no link até a leitura das 14h54."
     },
     {
       "codigo": "T4-AMPLO2",
@@ -155,7 +155,7 @@
       "conversas": 0,
       "compras": 0,
       "objetivo": "Venda no site — público amplo, plataforma.",
-      "leitura": "Entregando hoje: 1 impressões, 0 cliques no link até a leitura das 14h24."
+      "leitura": "Entregando hoje: 1 impressões, 0 cliques no link até a leitura das 14h54."
     },
     {
       "codigo": "T5-AMPLO2",
@@ -175,7 +175,7 @@
       "conversas": 0,
       "compras": 0,
       "objetivo": "Venda no site — público amplo, ângulo imprimir.",
-      "leitura": "Entregando hoje: 171 impressões, 2 cliques no link até a leitura das 14h24."
+      "leitura": "Entregando hoje: 171 impressões, 2 cliques no link até a leitura das 14h54."
     },
     {
       "codigo": "UGC-WPP",
@@ -186,7 +186,7 @@
       "orcamento": 10,
       "cor": "#0E9594",
       "objetivo": "Conversa no WhatsApp — vídeo UGC, otimização para Comprar no pixel.",
-      "leitura": "Ativa; ainda sem gasto nem entrega em 28/12 até a leitura das 14h24.",
+      "leitura": "Ativa; ainda sem gasto nem entrega em 28/12 até a leitura das 14h54.",
       "gasto": 0,
       "impressoes": 0,
       "cliques": 0,
@@ -206,7 +206,7 @@
       "orcamento": 10,
       "cor": "#F59E0B",
       "objetivo": "Venda no site — vídeo UGC, evento Comprar, UTMs dinâmicas, público amplo de escola sem maternidade.",
-      "leitura": "Entregando hoje: 10 impressões, 0 cliques no link até a leitura das 14h24.",
+      "leitura": "Entregando hoje: 10 impressões, 0 cliques no link até a leitura das 14h54.",
       "gasto": 0.22,
       "impressoes": 10,
       "cliques": 0,
@@ -546,7 +546,7 @@
       "checkoutReal": 0,
       "vendas": 0,
       "faturamento": 0,
-      "nota": "Dia em andamento, Leitura interna das 14h24 de 28/12: R$ 8,30, 346 impressões, 8 cliques (4 no link), incluindo a T5 original pausada (R$ 2,76). Originais T3/T4/T5 pausadas, 7 campanhas ativas. 1 lead (Fabiana Araujo, T3-AMPLO2, chegou 05:43, sem resposta até 09:16); vendas/checkout sem registro novo (Cakto conferida 09:15: 0 vendas; teste interno descontado).",
+      "nota": "Dia em andamento, Leitura interna das 14h54 de 28/12: R$ 8,30, 346 impressões, 8 cliques (4 no link), incluindo a T5 original pausada (R$ 2,76). Originais T3/T4/T5 pausadas, 7 campanhas ativas. 1 lead (Fabiana Araujo, T3-AMPLO2, chegou 05:43, sem resposta até 09:16); vendas/checkout sem registro novo (Cakto conferida 09:15: 0 vendas; teste interno descontado).",
       "campanhas": [
         {
           "codigo": "T3",
