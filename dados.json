@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-27T23:30:36-03:00",
+ "atualizadoEm": "2026-12-27T23:52:46-03:00",
  "conta": "MUSE PRO",
  "hoje": {
   "data": "2026-12-27",
@@ -389,7 +389,7 @@
    "checkoutReal": 0,
    "vendas": 0,
    "faturamento": 0,
-   "nota": "Leitura das 23h24 (sincronizada às 23h30): R$ 27,47, 1494 impressões, 33 cliques (19 no link), 3 conversas iniciadas (T2-AMPLO2 2, T1-AMPLO2 1), 0 compras/vendas. Leads: Israele e Carine (T2-AMPLO2), Tatielle (T1-AMPLO2, escolheu Essencial e bloqueou). Saldo pré-pago R$ 1,71 na leitura das 19h31. 9 campanhas ativas na leitura (2 UGC ativas, ainda sem gasto); LK-T3-WPP-CAPA original pausada e fora da leitura ativa, com o gasto do dia mantido no total. Checkout Cakto não relido nesta leitura; teste interno segue descontado.",
+   "nota": "Leitura das 23h24 (sincronizada às 23h52): R$ 27,47, 1494 impressões, 33 cliques (19 no link), 3 conversas iniciadas (T2-AMPLO2 2, T1-AMPLO2 1), 0 compras/vendas. Leads: Israele e Carine (T2-AMPLO2), Tatielle (T1-AMPLO2, escolheu Essencial e bloqueou). Saldo pré-pago R$ 1,71 na leitura das 19h31. 9 campanhas ativas na leitura (2 UGC ativas, ainda sem gasto); LK-T3-WPP-CAPA original pausada e fora da leitura ativa, com o gasto do dia mantido no total. Checkout Cakto não relido nesta leitura; teste interno segue descontado.",
    "campanhas": [
     {
      "codigo": "T3",
