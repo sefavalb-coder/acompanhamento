@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-29T13:53:51-03:00",
+  "atualizadoEm": "2026-12-29T14:23:52-03:00",
   "conta": "MUSE PRO",
   "hoje": {
     "data": "2026-12-29",
@@ -135,7 +135,7 @@
       "conversas": 0,
       "compras": 0,
       "objetivo": "Conversa no WhatsApp — público amplo, criativo da capa.",
-      "leitura": "Ativa em 29/12; ainda sem gasto nem entrega até a leitura das 13h53."
+      "leitura": "Ativa em 29/12; ainda sem gasto nem entrega até a leitura das 14h23."
     },
     {
       "codigo": "T4-AMPLO2",
@@ -175,7 +175,7 @@
       "conversas": 0,
       "compras": 0,
       "objetivo": "Venda no site — público amplo, ângulo imprimir.",
-      "leitura": "Ativa em 29/12; ainda sem gasto nem entrega até a leitura das 13h53."
+      "leitura": "Ativa em 29/12; ainda sem gasto nem entrega até a leitura das 14h23."
     },
     {
       "codigo": "UGC-WPP",
@@ -186,7 +186,7 @@
       "orcamento": 10,
       "cor": "#0E9594",
       "objetivo": "Conversa no WhatsApp — vídeo UGC, otimização para Comprar no pixel.",
-      "leitura": "Ativa em 29/12; ainda sem gasto nem entrega até a leitura das 13h53.",
+      "leitura": "Ativa em 29/12; ainda sem gasto nem entrega até a leitura das 14h23.",
       "gasto": 0,
       "impressoes": 0,
       "cliques": 0,
@@ -703,7 +703,7 @@
       "checkoutReal": 0,
       "vendas": 0,
       "faturamento": 0,
-      "nota": "Dia em andamento, leitura interna das 13h53 de 29/12: R$ 0,00, 0 impressões, 0 cliques. Só 3 campanhas ativas na leitura (LK-UGC-WPP, LK-T3-WPP-CAPA-AMPLO2 e LK-T5-SITE-IMPRIMIR-AMPLO2); as demais pausadas. Leads/vendas/checkout sem registro novo (valores do dia zerados no início do dia; Cakto é foto manual, teste interno descontado).",
+      "nota": "Dia em andamento, leitura interna das 14h23 de 29/12: R$ 0,00, 0 impressões, 0 cliques. Só 3 campanhas ativas na leitura (LK-UGC-WPP, LK-T3-WPP-CAPA-AMPLO2 e LK-T5-SITE-IMPRIMIR-AMPLO2); as demais pausadas. Leads/vendas/checkout sem registro novo (valores do dia zerados no início do dia; Cakto é foto manual, teste interno descontado).",
       "campanhas": [
         {
           "codigo": "T3",
