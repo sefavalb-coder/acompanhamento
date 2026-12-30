@@ -1,14 +1,14 @@
 {
-  "atualizadoEm": "2026-12-29T23:22:46-03:00",
+  "atualizadoEm": "2026-12-30T07:53:58-03:00",
   "conta": "MUSE PRO",
   "hoje": {
-    "data": "2026-12-29",
-    "gasto": 0,
-    "impressoes": 0,
-    "cliques": 0,
+    "data": "2026-12-30",
+    "gasto": 1.8,
+    "impressoes": 52,
+    "cliques": 3,
     "cliquesLink": 0,
-    "ctr": null,
-    "cpc": null,
+    "ctr": 5.77,
+    "cpc": 0.6,
     "conversas": 0,
     "compras": 0,
     "leads": 0,
@@ -35,7 +35,7 @@
       "conversas": 0,
       "compras": 0,
       "objetivo": "Conversa no WhatsApp — criativo da capa, atendimento Professor Marcio.",
-      "leitura": "Pausada desde 27/12 (regra dos R$ 14); sem gasto em 29/12."
+      "leitura": "Pausada desde 27/12 (regra dos R$ 14); sem gasto em 30/12."
     },
     {
       "codigo": "T4",
@@ -55,7 +55,7 @@
       "conversas": 0,
       "compras": 0,
       "objetivo": "Venda no site — página de dois planos com pop-up de upgrade.",
-      "leitura": "Pausada em 28/12; sem gasto em 29/12."
+      "leitura": "Pausada em 28/12; sem gasto em 30/12."
     },
     {
       "codigo": "T5",
@@ -75,7 +75,7 @@
       "conversas": 0,
       "compras": 0,
       "objetivo": "Venda no site — ângulo imprimir, página de dois planos.",
-      "leitura": "Pausada em 28/12 ~09:01 pela regra dos R$ 14 (acumulado R$ 15,54, 0 vendas); sem gasto em 29/12."
+      "leitura": "Pausada em 28/12 ~09:01 pela regra dos R$ 14 (acumulado R$ 15,54, 0 vendas); sem gasto em 30/12."
     },
     {
       "codigo": "T1-AMPLO2",
@@ -95,7 +95,7 @@
       "conversas": 0,
       "compras": 0,
       "objetivo": "Conversa no WhatsApp — público amplo 18–65+, termos de escola.",
-      "leitura": "Pausada em 28/12; sem gasto em 29/12."
+      "leitura": "Pausada em 28/12; sem gasto em 30/12."
     },
     {
       "codigo": "T2-AMPLO2",
@@ -115,7 +115,7 @@
       "conversas": 0,
       "compras": 0,
       "objetivo": "Conversa no WhatsApp — público amplo, ângulo imprimir.",
-      "leitura": "Pausada em 28/12; sem gasto em 29/12."
+      "leitura": "Pausada em 28/12; sem gasto em 30/12."
     },
     {
       "codigo": "T3-AMPLO2",
@@ -125,17 +125,17 @@
       "status": "Ativa",
       "orcamento": 10,
       "cor": "#6FA800",
-      "gasto": 0,
-      "impressoes": 0,
+      "gasto": 0.47,
+      "impressoes": 13,
       "cliques": 0,
       "cliquesLink": 0,
-      "ctr": null,
+      "ctr": 0,
       "cpc": null,
-      "cpm": null,
+      "cpm": 36.15,
       "conversas": 0,
       "compras": 0,
       "objetivo": "Conversa no WhatsApp — público amplo, criativo da capa.",
-      "leitura": "Ativa em 29/12; ainda sem gasto nem entrega até a leitura das 22h54."
+      "leitura": "Ativa em 30/12; leitura das 07h53: R$ 0,47, 13 impressões, 0 cliques."
     },
     {
       "codigo": "T4-AMPLO2",
@@ -155,7 +155,7 @@
       "conversas": 0,
       "compras": 0,
       "objetivo": "Venda no site — público amplo, plataforma.",
-      "leitura": "Pausada em 28/12; sem gasto em 29/12."
+      "leitura": "Pausada em 28/12; sem gasto em 30/12."
     },
     {
       "codigo": "T5-AMPLO2",
@@ -165,17 +165,17 @@
       "status": "Ativa",
       "orcamento": 10,
       "cor": "#D6336C",
-      "gasto": 0,
-      "impressoes": 0,
-      "cliques": 0,
+      "gasto": 1.09,
+      "impressoes": 20,
+      "cliques": 2,
       "cliquesLink": 0,
-      "ctr": null,
-      "cpc": null,
-      "cpm": null,
+      "ctr": 10,
+      "cpc": 0.55,
+      "cpm": 54.5,
       "conversas": 0,
       "compras": 0,
       "objetivo": "Venda no site — público amplo, ângulo imprimir.",
-      "leitura": "Ativa em 29/12; ainda sem gasto nem entrega até a leitura das 22h54."
+      "leitura": "Ativa em 30/12; leitura das 07h53: R$ 1,09, 20 impressões, 2 cliques, 0 cliques no link."
     },
     {
       "codigo": "UGC-WPP",
@@ -186,14 +186,14 @@
       "orcamento": 10,
       "cor": "#0E9594",
       "objetivo": "Conversa no WhatsApp — vídeo UGC, otimização para Comprar no pixel.",
-      "leitura": "Ativa em 29/12; ainda sem gasto nem entrega até a leitura das 22h54.",
-      "gasto": 0,
-      "impressoes": 0,
-      "cliques": 0,
+      "leitura": "Ativa em 30/12; leitura das 07h53: R$ 0,24, 19 impressões, 1 clique, 0 cliques no link.",
+      "gasto": 0.24,
+      "impressoes": 19,
+      "cliques": 1,
       "cliquesLink": 0,
-      "ctr": null,
-      "cpc": null,
-      "cpm": null,
+      "ctr": 5.26,
+      "cpc": 0.24,
+      "cpm": 12.63,
       "conversas": 0,
       "compras": 0
     },
@@ -206,7 +206,7 @@
       "orcamento": 10,
       "cor": "#F59E0B",
       "objetivo": "Venda no site — vídeo UGC, evento Comprar, UTMs dinâmicas, público amplo de escola sem maternidade.",
-      "leitura": "Pausada em 28/12; sem gasto em 29/12.",
+      "leitura": "Pausada em 28/12; sem gasto em 30/12.",
       "gasto": 0,
       "impressoes": 0,
       "cliques": 0,
@@ -692,7 +692,7 @@
     },
     {
       "data": "2026-12-29",
-      "status": "em andamento",
+      "status": "fechado",
       "gasto": 0,
       "impressoes": 0,
       "cliques": 0,
@@ -703,7 +703,7 @@
       "checkoutReal": 0,
       "vendas": 0,
       "faturamento": 0,
-      "nota": "Dia em andamento, leitura interna das 22h54 de 29/12: R$ 0,00, 0 impressões, 0 cliques. Só 3 campanhas ativas na leitura (LK-UGC-WPP, LK-T3-WPP-CAPA-AMPLO2 e LK-T5-SITE-IMPRIMIR-AMPLO2); as demais pausadas. Leads/vendas/checkout sem registro novo (valores do dia zerados no início do dia; Cakto é foto manual, teste interno descontado).",
+      "nota": "Fechamento 29/12, leitura interna das 23h23 e confirmação na virada: R$ 0,00, 0 impressões, 0 cliques. Só 3 campanhas ativas na leitura (LK-UGC-WPP, LK-T3-WPP-CAPA-AMPLO2 e LK-T5-SITE-IMPRIMIR-AMPLO2); as demais pausadas. Leads/vendas/checkout sem registro novo (Cakto é foto manual, teste interno descontado).",
       "campanhas": [
         {
           "codigo": "T3",
@@ -828,6 +828,163 @@
           "cliquesLink": 0,
           "ctr": null,
           "cpc": null,
+          "conversas": 0,
+          "compras": 0
+        },
+        {
+          "codigo": "UGC-SITE",
+          "nome": "LK-UGC-SITE",
+          "destino": "Site",
+          "cor": "#F59E0B",
+          "gasto": 0,
+          "impressoes": 0,
+          "cliques": 0,
+          "cliquesLink": 0,
+          "ctr": null,
+          "cpc": null,
+          "conversas": 0,
+          "compras": 0
+        }
+      ]
+    },
+    {
+      "data": "2026-12-30",
+      "status": "em andamento",
+      "gasto": 1.8,
+      "impressoes": 52,
+      "cliques": 3,
+      "cliquesLink": 0,
+      "conversas": 0,
+      "compras": 0,
+      "leads": 0,
+      "checkoutReal": 0,
+      "vendas": 0,
+      "faturamento": 0,
+      "nota": "Dia em andamento, leitura interna das 07h53 de 30/12: R$ 1,80, 52 impressões, 3 cliques (0 no link). Só 3 campanhas ativas na leitura (LK-UGC-WPP, LK-T3-WPP-CAPA-AMPLO2 e LK-T5-SITE-IMPRIMIR-AMPLO2); as demais pausadas. Leads/vendas/checkout sem registro novo (Cakto é foto manual, teste interno descontado).",
+      "campanhas": [
+        {
+          "codigo": "T3",
+          "nome": "LK-T3-WPP-CAPA",
+          "destino": "WhatsApp",
+          "cor": "#6FA800",
+          "gasto": 0,
+          "impressoes": 0,
+          "cliques": 0,
+          "cliquesLink": 0,
+          "ctr": null,
+          "cpc": null,
+          "conversas": 0,
+          "compras": 0
+        },
+        {
+          "codigo": "T4",
+          "nome": "LK-T4-SITE-PLATAFORMA",
+          "destino": "Site",
+          "cor": "#2F7FE0",
+          "gasto": 0,
+          "impressoes": 0,
+          "cliques": 0,
+          "cliquesLink": 0,
+          "ctr": null,
+          "cpc": null,
+          "conversas": 0,
+          "compras": 0
+        },
+        {
+          "codigo": "T5",
+          "nome": "LK-T5-SITE-IMPRIMIR",
+          "destino": "Site",
+          "cor": "#D6336C",
+          "gasto": 0,
+          "impressoes": 0,
+          "cliques": 0,
+          "cliquesLink": 0,
+          "ctr": null,
+          "cpc": null,
+          "conversas": 0,
+          "compras": 0
+        },
+        {
+          "codigo": "T1-AMPLO2",
+          "nome": "LK-T1-WPP-PLATAFORMA-AMPLO2",
+          "destino": "WhatsApp",
+          "cor": "#E67E22",
+          "gasto": 0,
+          "impressoes": 0,
+          "cliques": 0,
+          "cliquesLink": 0,
+          "ctr": null,
+          "cpc": null,
+          "conversas": 0,
+          "compras": 0
+        },
+        {
+          "codigo": "T2-AMPLO2",
+          "nome": "LK-T2-WPP-IMPRIMIR-AMPLO2",
+          "destino": "WhatsApp",
+          "cor": "#8B5CF6",
+          "gasto": 0,
+          "impressoes": 0,
+          "cliques": 0,
+          "cliquesLink": 0,
+          "ctr": null,
+          "cpc": null,
+          "conversas": 0,
+          "compras": 0
+        },
+        {
+          "codigo": "T3-AMPLO2",
+          "nome": "LK-T3-WPP-CAPA-AMPLO2",
+          "destino": "WhatsApp",
+          "cor": "#6FA800",
+          "gasto": 0.47,
+          "impressoes": 13,
+          "cliques": 0,
+          "cliquesLink": 0,
+          "ctr": 0,
+          "cpc": null,
+          "conversas": 0,
+          "compras": 0
+        },
+        {
+          "codigo": "T4-AMPLO2",
+          "nome": "LK-T4-SITE-PLATAFORMA-AMPLO2",
+          "destino": "Site",
+          "cor": "#2F7FE0",
+          "gasto": 0,
+          "impressoes": 0,
+          "cliques": 0,
+          "cliquesLink": 0,
+          "ctr": null,
+          "cpc": null,
+          "conversas": 0,
+          "compras": 0
+        },
+        {
+          "codigo": "T5-AMPLO2",
+          "nome": "LK-T5-SITE-IMPRIMIR-AMPLO2",
+          "destino": "Site",
+          "cor": "#D6336C",
+          "gasto": 1.09,
+          "impressoes": 20,
+          "cliques": 2,
+          "cliquesLink": 0,
+          "ctr": 10,
+          "cpc": 0.55,
+          "conversas": 0,
+          "compras": 0
+        },
+        {
+          "codigo": "UGC-WPP",
+          "nome": "LK-UGC-WPP",
+          "destino": "WhatsApp",
+          "cor": "#0E9594",
+          "gasto": 0.24,
+          "impressoes": 19,
+          "cliques": 1,
+          "cliquesLink": 0,
+          "ctr": 5.26,
+          "cpc": 0.24,
           "conversas": 0,
           "compras": 0
         },
