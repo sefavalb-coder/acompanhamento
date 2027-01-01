@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2027-01-01T11:56:28-03:00",
+  "atualizadoEm": "2027-01-01T14:56:58-03:00",
   "conta": "MUSE PRO",
   "hoje": {
     "data": "2027-01-01",
@@ -9,9 +9,9 @@
     "cliquesLink": 0,
     "ctr": null,
     "cpc": null,
-    "conversas": 0,
+    "conversas": 1,
     "compras": 0,
-    "leads": 0,
+    "leads": 1,
     "checkoutReal": 0,
     "vendas": 0,
     "faturamento": 0
@@ -135,7 +135,7 @@
       "conversas": 0,
       "compras": 0,
       "objetivo": "Conversa no WhatsApp — público amplo, criativo da capa.",
-      "leitura": "Ativa em 01/01; leitura interna das 11h56: R$ 0,00, 0 impressões, 0 cliques, 0 conversas. Em 31/12: R$ 3,12, 638 impressões, 55 cliques (4 no link), CTR 8,62%, 1 conversa."
+      "leitura": "Ativa em 01/01; leitura interna das 14h56: R$ 0,00, 0 impressões, 0 cliques, 0 conversas. Em 31/12: R$ 3,12, 638 impressões, 55 cliques (4 no link), CTR 8,62%, 1 conversa."
     },
     {
       "codigo": "T4-AMPLO2",
@@ -186,7 +186,7 @@
       "orcamento": 10,
       "cor": "#0E9594",
       "objetivo": "Conversa no WhatsApp — vídeo UGC, otimização para Comprar no pixel.",
-      "leitura": "Ativa em 01/01; leitura interna das 11h56: R$ 0,00, 0 impressões, 0 cliques, 0 conversas. Em 31/12: R$ 2,21, 268 impressões, 28 cliques, CTR 10,45%, 0 conversas.",
+      "leitura": "Ativa em 01/01; leitura interna das 14h56: R$ 0,00, 0 impressões, 0 cliques, 1 conversa atribuída. Em 31/12: R$ 2,21, 268 impressões, 28 cliques, CTR 10,45%, 0 conversas.",
       "gasto": 0,
       "impressoes": 0,
       "cliques": 0,
@@ -194,7 +194,7 @@
       "ctr": null,
       "cpc": null,
       "cpm": null,
-      "conversas": 0,
+      "conversas": 1,
       "compras": 0
     },
     {
@@ -206,7 +206,7 @@
       "orcamento": 10,
       "cor": "#F59E0B",
       "objetivo": "Venda no site — vídeo UGC, evento Comprar, UTMs dinâmicas, público amplo de escola sem maternidade.",
-      "leitura": "Ativa em 01/01; leitura interna das 11h56: R$ 0,00, 0 impressões, 0 cliques, 0 conversas. Em 31/12: R$ 5,15, 151 impressões, 3 cliques, CTR 1,99%, 0 conversas.",
+      "leitura": "Ativa em 01/01; leitura interna das 14h56: R$ 0,00, 0 impressões, 0 cliques, 0 conversas. Em 31/12: R$ 5,15, 152 impressões, 3 cliques, CTR 1,97%, 0 conversas.",
       "gasto": 0,
       "impressoes": 0,
       "cliques": 0,
@@ -1168,13 +1168,13 @@
       "impressoes": 0,
       "cliques": 0,
       "cliquesLink": 0,
-      "conversas": 0,
+      "conversas": 1,
       "compras": 0,
-      "leads": 0,
+      "leads": 1,
       "checkoutReal": 0,
       "vendas": 0,
       "faturamento": 0,
-      "nota": "Dia em andamento, leitura interna das 11h56 de 01/01: R$ 0,00, 0 impressões, 0 cliques, 0 conversas, 0 compras nas 3 campanhas ativas (LK-UGC-WPP, LK-UGC-SITE e LK-T3-WPP-CAPA-AMPLO2, R$ 10/dia cada). Vendas/checkout sem registro novo (Cakto é foto manual, teste interno descontado).",
+      "nota": "Dia em andamento, leitura interna das 14h56 de 01/01: R$ 0,00, 0 impressões, 0 cliques, 1 conversa atribuída à LK-UGC-WPP, 0 compras nas 3 campanhas ativas (LK-UGC-WPP, LK-UGC-SITE e LK-T3-WPP-CAPA-AMPLO2, R$ 10/dia cada). Vendas/checkout sem registro novo (Cakto é foto manual, teste interno descontado).",
       "campanhas": [
         {
           "codigo": "T3",
@@ -1299,7 +1299,7 @@
           "cliquesLink": 0,
           "ctr": null,
           "cpc": null,
-          "conversas": 0,
+          "conversas": 1,
           "compras": 0
         },
         {
