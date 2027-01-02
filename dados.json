@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2027-01-02T05:55:28-03:00",
+  "atualizadoEm": "2027-01-02T08:54:50-03:00",
   "conta": "MUSE PRO",
   "hoje": {
     "data": "2027-01-02",
@@ -35,7 +35,7 @@
       "conversas": 0,
       "compras": 0,
       "objetivo": "Conversa no WhatsApp — criativo da capa, atendimento Professor Marcio.",
-      "leitura": "Pausada desde 27/12 (regra dos R$ 14); sem gasto em 02/01 (leitura interna das 02h57 de 02/01)."
+      "leitura": "Pausada desde 27/12 (regra dos R$ 14); sem gasto em 02/01 (leitura interna das 05h57 de 02/01)."
     },
     {
       "codigo": "T4",
@@ -55,7 +55,7 @@
       "conversas": 0,
       "compras": 0,
       "objetivo": "Venda no site — página de dois planos com pop-up de upgrade.",
-      "leitura": "Pausada em 28/12; sem gasto em 02/01 (leitura interna das 02h57 de 02/01)."
+      "leitura": "Pausada em 28/12; sem gasto em 02/01 (leitura interna das 05h57 de 02/01)."
     },
     {
       "codigo": "T5",
@@ -75,7 +75,7 @@
       "conversas": 0,
       "compras": 0,
       "objetivo": "Venda no site — ângulo imprimir, página de dois planos.",
-      "leitura": "Pausada em 28/12 ~09:01 pela regra dos R$ 14 (acumulado R$ 15,54, 0 vendas); sem gasto em 02/01 (leitura interna das 02h57 de 02/01)."
+      "leitura": "Pausada em 28/12 ~09:01 pela regra dos R$ 14 (acumulado R$ 15,54, 0 vendas); sem gasto em 02/01 (leitura interna das 05h57 de 02/01)."
     },
     {
       "codigo": "T1-AMPLO2",
@@ -95,7 +95,7 @@
       "conversas": 0,
       "compras": 0,
       "objetivo": "Conversa no WhatsApp — público amplo 18–65+, termos de escola.",
-      "leitura": "Pausada em 28/12; sem gasto em 02/01 (leitura interna das 02h57 de 02/01)."
+      "leitura": "Pausada em 28/12; sem gasto em 02/01 (leitura interna das 05h57 de 02/01)."
     },
     {
       "codigo": "T2-AMPLO2",
@@ -115,7 +115,7 @@
       "conversas": 0,
       "compras": 0,
       "objetivo": "Conversa no WhatsApp — público amplo, ângulo imprimir.",
-      "leitura": "Pausada em 28/12; sem gasto em 02/01 (leitura interna das 02h57 de 02/01)."
+      "leitura": "Pausada em 28/12; sem gasto em 02/01 (leitura interna das 05h57 de 02/01)."
     },
     {
       "codigo": "T3-AMPLO2",
@@ -135,7 +135,7 @@
       "conversas": 0,
       "compras": 0,
       "objetivo": "Conversa no WhatsApp — público amplo, criativo da capa.",
-      "leitura": "Pausada; leitura interna das 02h57 de 02/01: R$ 0,00, 0 impressões, 0 cliques, 0 conversas em 02/01. Em 31/12: R$ 3,12, 638 impressões, 55 cliques (4 no link), CTR 8,62%, 1 conversa."
+      "leitura": "Pausada; leitura interna das 05h57 de 02/01: R$ 0,00, 0 impressões, 0 cliques, 0 conversas em 02/01. Em 31/12: R$ 3,12, 638 impressões, 55 cliques (4 no link), CTR 8,62%, 1 conversa."
     },
     {
       "codigo": "T4-AMPLO2",
@@ -155,7 +155,7 @@
       "conversas": 0,
       "compras": 0,
       "objetivo": "Venda no site — público amplo, plataforma.",
-      "leitura": "Pausada em 28/12; sem gasto em 02/01 (leitura interna das 02h57 de 02/01)."
+      "leitura": "Pausada em 28/12; sem gasto em 02/01 (leitura interna das 05h57 de 02/01)."
     },
     {
       "codigo": "T5-AMPLO2",
@@ -175,7 +175,7 @@
       "conversas": 0,
       "compras": 0,
       "objetivo": "Venda no site — público amplo, ângulo imprimir.",
-      "leitura": "Pausada; sem gasto em 02/01 (leitura interna das 02h57 de 02/01). Em 30/12 gastou R$ 9,34 antes de pausar."
+      "leitura": "Pausada; sem gasto em 02/01 (leitura interna das 05h57 de 02/01). Em 30/12 gastou R$ 9,34 antes de pausar."
     },
     {
       "codigo": "UGC-WPP",
@@ -186,7 +186,7 @@
       "orcamento": 10,
       "cor": "#0E9594",
       "objetivo": "Conversa no WhatsApp — vídeo UGC, otimização para Comprar no pixel.",
-      "leitura": "Pausada; leitura interna das 02h57 de 02/01: R$ 0,00, 0 impressões, 0 cliques, 0 conversas em 02/01 (1 conversa atribuída em 01/01). Em 31/12: R$ 2,21, 268 impressões, 28 cliques, CTR 10,45%, 0 conversas.",
+      "leitura": "Pausada; leitura interna das 05h57 de 02/01: R$ 0,00, 0 impressões, 0 cliques, 0 conversas em 02/01 (1 conversa atribuída em 01/01). Em 31/12: R$ 2,21, 268 impressões, 28 cliques, CTR 10,45%, 0 conversas.",
       "gasto": 0,
       "impressoes": 0,
       "cliques": 0,
@@ -206,7 +206,7 @@
       "orcamento": 10,
       "cor": "#F59E0B",
       "objetivo": "Venda no site — vídeo UGC, evento Comprar, UTMs dinâmicas, público amplo de escola sem maternidade.",
-      "leitura": "Pausada; leitura interna das 02h57 de 02/01: R$ 0,00, 0 impressões, 0 cliques, 0 conversas em 02/01. Em 31/12: R$ 5,15, 152 impressões, 3 cliques, CTR 1,97%, 0 conversas.",
+      "leitura": "Pausada; leitura interna das 05h57 de 02/01: R$ 0,00, 0 impressões, 0 cliques, 0 conversas em 02/01. Em 31/12: R$ 5,15, 152 impressões, 3 cliques, CTR 1,97%, 0 conversas.",
       "gasto": 0,
       "impressoes": 0,
       "cliques": 0,
@@ -1331,7 +1331,7 @@
       "checkoutReal": 0,
       "vendas": 0,
       "faturamento": 0,
-      "nota": "Dia em andamento; leitura interna das 02h57 de 02/01: nenhuma campanha LK entregou hoje, todas pausadas, R$ 0,00, 0 impressões e 0 conversas. Histórico até 01/01 atualizado, com 1 conversa atribuída à LK-UGC-WPP em 01/01. Sem registro novo de leads, vendas ou checkout para 02/01 nesta leitura (Cakto é foto manual, teste interno descontado).",
+      "nota": "Dia em andamento; leitura interna das 05h57 de 02/01: nenhuma campanha LK entregou hoje, todas pausadas, R$ 0,00, 0 impressões e 0 conversas. Histórico até 01/01 atualizado, com 1 conversa atribuída à LK-UGC-WPP em 01/01. Sem registro novo de leads, vendas ou checkout para 02/01 nesta leitura (Cakto é foto manual, teste interno descontado).",
       "campanhas": [
         {
           "codigo": "T3",
